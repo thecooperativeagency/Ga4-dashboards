@@ -1,234 +1,222 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "brian_harris_bmw": {
     "q1_2026": {
-      "sessions": 80955,
-      "users": 69659,
-      "newUsers": 49773,
-      "pageviews": 245052,
-      "pagesPerSession": 3.15,
-      "bounceRate": 49.1,
-      "avgSessionDuration": 692.8,
-      "engagementRate": 50.9,
-      "mobilePct": 64.5
+      "sessions": 79654,
+      "users": 68345,
+      "newUsers": 48355,
+      "pageviews": 243768,
+      "pagesPerSession": 3.18,
+      "bounceRate": 47.8,
+      "avgSessionDuration": 714.4,
+      "engagementRate": 52.2,
+      "mobilePct": 65.7
     },
     "q1_prev": {
-      "sessions": 67440,
-      "users": 56060,
-      "newUsers": 39253,
-      "pageviews": 226440,
+      "sessions": 67846,
+      "users": 56391,
+      "newUsers": 39507,
+      "pageviews": 228262,
       "pagesPerSession": 3.34,
-      "bounceRate": 45.6,
-      "avgSessionDuration": 211.9,
-      "engagementRate": 54.4,
-      "mobilePct": 65.0
+      "bounceRate": 45.8,
+      "avgSessionDuration": 212.2,
+      "engagementRate": 54.2,
+      "mobilePct": 65.1
     },
     "last30": {
-      "sessions": 27779,
-      "users": 24064,
-      "newUsers": 17319,
-      "pageviews": 78875,
-      "pagesPerSession": 2.93,
-      "bounceRate": 50.7,
-      "avgSessionDuration": 340.2,
-      "engagementRate": 49.3,
-      "mobilePct": 68.5
+      "sessions": 27689,
+      "users": 23985,
+      "newUsers": 17337,
+      "pageviews": 77838,
+      "pagesPerSession": 2.87,
+      "bounceRate": 51.0,
+      "avgSessionDuration": 329.5,
+      "engagementRate": 49.0,
+      "mobilePct": 69.0
     },
     "last60": {
-      "sessions": 54217,
-      "users": 46369,
-      "newUsers": 32705,
-      "pageviews": 160639,
-      "pagesPerSession": 3.08,
+      "sessions": 54157,
+      "users": 46379,
+      "newUsers": 32765,
+      "pageviews": 159559,
+      "pagesPerSession": 3.03,
       "bounceRate": 48.6,
-      "avgSessionDuration": 759.4,
+      "avgSessionDuration": 651.5,
       "engagementRate": 51.4,
-      "mobilePct": 68.3
+      "mobilePct": 68.8
     },
     "last90": {
-      "sessions": 80955,
-      "users": 69659,
-      "newUsers": 49773,
-      "pageviews": 245052,
-      "pagesPerSession": 3.15,
-      "bounceRate": 49.1,
-      "avgSessionDuration": 692.8,
-      "engagementRate": 50.9,
-      "mobilePct": 64.5
+      "sessions": 79654,
+      "users": 68345,
+      "newUsers": 48355,
+      "pageviews": 243768,
+      "pagesPerSession": 3.18,
+      "bounceRate": 47.8,
+      "avgSessionDuration": 714.4,
+      "engagementRate": 52.2,
+      "mobilePct": 65.7
     },
     "mtd": {
-      "sessions": 2709,
-      "users": 2277,
-      "newUsers": 1600,
-      "pageviews": 8232,
-      "pagesPerSession": 3.04,
-      "bounceRate": 46.8,
-      "avgSessionDuration": 200.4,
-      "engagementRate": 53.2,
-      "mobilePct": 59.0
+      "sessions": 4745,
+      "users": 3937,
+      "newUsers": 2685,
+      "pageviews": 15322,
+      "pagesPerSession": 3.25,
+      "bounceRate": 45.3,
+      "avgSessionDuration": 387.4,
+      "engagementRate": 54.7,
+      "mobilePct": 62.0
     },
     "prev30": {
-      "sessions": 26438,
-      "users": 22305,
-      "newUsers": 15386,
-      "pageviews": 81764,
-      "pagesPerSession": 3.12,
-      "bounceRate": 48.3,
-      "avgSessionDuration": 1162.6,
-      "engagementRate": 51.7,
-      "mobilePct": 67.5
+      "sessions": 26468,
+      "users": 22394,
+      "newUsers": 15428,
+      "pageviews": 81721,
+      "pagesPerSession": 3.14,
+      "bounceRate": 47.4,
+      "avgSessionDuration": 975.9,
+      "engagementRate": 52.6,
+      "mobilePct": 67.9
     },
     "prev60": {
-      "sessions": 82985,
-      "users": 75717,
-      "newUsers": 63763,
-      "pageviews": 197123,
-      "pagesPerSession": 2.36,
-      "bounceRate": 68.9,
-      "avgSessionDuration": 235.4,
-      "engagementRate": 31.1,
-      "mobilePct": 36.6
+      "sessions": 82082,
+      "users": 74816,
+      "newUsers": 62828,
+      "pageviews": 196123,
+      "pagesPerSession": 2.37,
+      "bounceRate": 68.6,
+      "avgSessionDuration": 309.8,
+      "engagementRate": 31.4,
+      "mobilePct": 36.4
     },
     "prev90": {
-      "sessions": 110284,
-      "users": 98109,
-      "newUsers": 81038,
-      "pageviews": 294998,
-      "pagesPerSession": 2.72,
-      "bounceRate": 64.0,
-      "avgSessionDuration": 148.6,
-      "engagementRate": 36.0,
-      "mobilePct": 40.1
+      "sessions": 111068,
+      "users": 98948,
+      "newUsers": 82003,
+      "pageviews": 294457,
+      "pagesPerSession": 2.67,
+      "bounceRate": 64.8,
+      "avgSessionDuration": 145.5,
+      "engagementRate": 35.2,
+      "mobilePct": 39.5
     },
     "prev_mtd": {
-      "sessions": 3345,
-      "users": 2804,
-      "newUsers": 1928,
-      "pageviews": 10267,
-      "pagesPerSession": 3.05,
-      "bounceRate": 49.6,
-      "avgSessionDuration": 492.7,
-      "engagementRate": 50.4,
-      "mobilePct": 64.0
+      "sessions": 5324,
+      "users": 4414,
+      "newUsers": 2907,
+      "pageviews": 17762,
+      "pagesPerSession": 3.34,
+      "bounceRate": 46.4,
+      "avgSessionDuration": 535.7,
+      "engagementRate": 53.6,
+      "mobilePct": 63.9
     },
     "windows": {
       "last30": {
-        "start": "2026-11-04",
-        "end": "2026-12-03"
+        "start": "2026-11-07",
+        "end": "2026-12-06"
       },
       "last60": {
-        "start": "2026-10-05",
-        "end": "2026-12-03"
+        "start": "2026-10-08",
+        "end": "2026-12-06"
       },
       "last90": {
-        "start": "2026-09-05",
-        "end": "2026-12-03"
+        "start": "2026-09-08",
+        "end": "2026-12-06"
       },
       "mtd": {
         "start": "2026-12-01",
-        "end": "2026-12-04"
+        "end": "2026-12-07"
       },
       "prev_mtd": {
         "start": "2026-11-01",
-        "end": "2026-11-04"
+        "end": "2026-11-07"
       }
     },
     "sources": [
       {
         "source": "google",
         "medium": "cpc",
-        "sessions": 29162,
-        "users": 22564
+        "sessions": 29023,
+        "users": 22559
       },
       {
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 20343,
-        "users": 15660
+        "sessions": 18710,
+        "users": 14153
       },
       {
         "source": "google",
         "medium": "organic",
-        "sessions": 16080,
-        "users": 7151
+        "sessions": 15943,
+        "users": 7124
       },
       {
         "source": "autoleadstar-nurture",
         "medium": "email",
-        "sessions": 1926,
-        "users": 1724
+        "sessions": 2095,
+        "users": 1835
       },
       {
         "source": "bing",
         "medium": "organic",
-        "sessions": 1781,
-        "users": 817
+        "sessions": 1795,
+        "users": 821
       },
       {
         "source": "fb",
         "medium": "paid",
-        "sessions": 1305,
-        "users": 801
+        "sessions": 1353,
+        "users": 825
       },
       {
         "source": "vinsolutions.app.coxautoinc.com",
         "medium": "referral",
-        "sessions": 871,
+        "sessions": 887,
         "users": 13
       },
       {
         "source": "amp",
         "medium": "email",
-        "sessions": 791,
-        "users": 585
+        "sessions": 765,
+        "users": 575
       },
       {
         "source": "bmwusa.com",
         "medium": "referral",
-        "sessions": 644,
-        "users": 367
+        "sessions": 638,
+        "users": 365
       },
       {
         "source": "autotrader.com",
         "medium": "referral",
-        "sessions": 632,
-        "users": 346
+        "sessions": 629,
+        "users": 349
       },
       {
         "source": "chatgpt.com",
         "medium": "ai-assistant",
-        "sessions": 542,
-        "users": 306
+        "sessions": 543,
+        "users": 310
       },
       {
         "source": "(not set)",
         "medium": "(not set)",
-        "sessions": 540,
-        "users": 1552
-      },
-      {
-        "source": "yahoo",
-        "medium": "organic",
-        "sessions": 497,
-        "users": 244
+        "sessions": 529,
+        "users": 1537
       },
       {
         "source": "autoleadstar-nurture",
         "medium": "sms",
-        "sessions": 440,
-        "users": 332
+        "sessions": 512,
+        "users": 377
       },
       {
-        "source": "vinurl.com",
-        "medium": "referral",
-        "sessions": 420,
-        "users": 265
-      },
-      {
-        "source": "facebook",
-        "medium": "cpc",
-        "sessions": 414,
-        "users": 350
+        "source": "yahoo",
+        "medium": "organic",
+        "sessions": 502,
+        "users": 242
       },
       {
         "source": "newsletter",
@@ -237,67 +225,67 @@
         "users": 280
       },
       {
+        "source": "vinurl.com",
+        "medium": "referral",
+        "sessions": 413,
+        "users": 261
+      },
+      {
         "source": "duckduckgo",
         "medium": "organic",
-        "sessions": 334,
-        "users": 97
+        "sessions": 343,
+        "users": 94
       },
       {
         "source": "amp",
         "medium": "sms",
-        "sessions": 331,
-        "users": 170
+        "sessions": 321,
+        "users": 168
+      },
+      {
+        "source": "facebook",
+        "medium": "cpc",
+        "sessions": 314,
+        "users": 271
       },
       {
         "source": "(data not available)",
         "medium": "(data not available)",
         "sessions": 301,
-        "users": 257
+        "users": 259
       }
     ],
-    "mobile_pct": 68.5,
+    "mobile_pct": 69.0,
     "high_bounce": [
       {
         "pagePath": "/service-specials",
-        "sessions": 100,
-        "bounceRate": 82.0,
-        "avgSessionDuration": 38.6
+        "sessions": 93,
+        "bounceRate": 84.9,
+        "avgSessionDuration": 30.8
       },
       {
         "pagePath": "/cars/new-530i",
-        "sessions": 2247,
-        "bounceRate": 77.3,
+        "sessions": 2243,
+        "bounceRate": 77.5,
         "avgSessionDuration": 53.7
       },
       {
-        "pagePath": "/inventory/New-2027-BMW-X6-xDrive40i-5UX33EX0XV9661639",
-        "sessions": 20,
-        "bounceRate": 75.0,
-        "avgSessionDuration": 10.0
-      },
-      {
         "pagePath": "/cars/bmw-x3",
-        "sessions": 2928,
+        "sessions": 2938,
         "bounceRate": 73.1,
-        "avgSessionDuration": 62.1
-      },
-      {
-        "pagePath": "",
-        "sessions": 25,
-        "bounceRate": 72.0,
-        "avgSessionDuration": 454.4
+        "avgSessionDuration": 61.7
       },
       {
         "pagePath": "/x5-private-event",
-        "sessions": 292,
-        "bounceRate": 71.2,
-        "avgSessionDuration": 91.5
+        "sessions": 293,
+        "bounceRate": 71.0,
+        "avgSessionDuration": 91.2
       },
       {
         "pagePath": "/inventory/New-2027-BMW-X6-xDrive40i-5UX33EX08V9661607",
-        "sessions": 44,
-        "bounceRate": 70.5,
-        "avgSessionDuration": 14.0
+        "sessions": 48,
+        "bounceRate": 68.8,
+        "avgSessionDuration": 13.1
       },
       {
         "pagePath": "/ultimate-driver-issue-03",
@@ -307,27 +295,39 @@
       },
       {
         "pagePath": "/oil-change",
-        "sessions": 1271,
-        "bounceRate": 63.7,
-        "avgSessionDuration": 73.0
+        "sessions": 1334,
+        "bounceRate": 61.6,
+        "avgSessionDuration": 69.3
       },
       {
-        "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP00T9653809",
-        "sessions": 23,
-        "bounceRate": 56.5,
-        "avgSessionDuration": 30.2
+        "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP02T9651513",
+        "sessions": 21,
+        "bounceRate": 57.1,
+        "avgSessionDuration": 49.9
       },
       {
-        "pagePath": "/inventory/New-2027-BMW-X6-xDrive40i-5UX33EX04V9659272",
-        "sessions": 36,
+        "pagePath": "/inventory/New-2027-BMW-X6-xDrive40i-5UX33EX0XV9661639",
+        "sessions": 27,
         "bounceRate": 55.6,
-        "avgSessionDuration": 13.9
+        "avgSessionDuration": 16.4
       },
       {
-        "pagePath": "/inventory/Used-2025-BMW-X3-30_xDrive-5UX53GP0XS9072221",
-        "sessions": 49,
-        "bounceRate": 53.1,
-        "avgSessionDuration": 78.0
+        "pagePath": "/inventory/New-2027-BMW-X5-40_xDrive-5UX63JF03V9652031",
+        "sessions": 20,
+        "bounceRate": 55.0,
+        "avgSessionDuration": 111.2
+      },
+      {
+        "pagePath": "/inventory/New-2027-BMW-X6-xDrive40i-5UX33EX09V9661406",
+        "sessions": 22,
+        "bounceRate": 54.5,
+        "avgSessionDuration": 28.1
+      },
+      {
+        "pagePath": "/inventory/Used-2021-BMW-7_Series-740i-WBA7T2C09MCG45439",
+        "sessions": 101,
+        "bounceRate": 53.5,
+        "avgSessionDuration": 80.7
       }
     ],
     "panels": {
@@ -337,141 +337,141 @@
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 5751,
-          "users": 5030,
-          "bounceRate": 79.0,
-          "avgSessionDuration": 58.9
+          "sessions": 5761,
+          "users": 5033,
+          "bounceRate": 79.1,
+          "avgSessionDuration": 59.2
         },
         {
           "campaign": "(organic)",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 2449,
-          "users": 1615,
-          "bounceRate": 17.0,
-          "avgSessionDuration": 321.0
+          "sessions": 2362,
+          "users": 1576,
+          "bounceRate": 17.1,
+          "avgSessionDuration": 308.3
         },
         {
           "campaign": "(referral)",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 976,
-          "users": 784,
-          "bounceRate": 48.6,
-          "avgSessionDuration": 143.9
+          "sessions": 945,
+          "users": 766,
+          "bounceRate": 49.2,
+          "avgSessionDuration": 132.8
         },
         {
           "campaign": "Service - Attack - In-Market Search Keywords | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 699,
-          "users": 667,
-          "bounceRate": 65.2,
-          "avgSessionDuration": 90.6
+          "sessions": 740,
+          "users": 704,
+          "bounceRate": 61.1,
+          "avgSessionDuration": 101.1
         },
         {
           "campaign": "Service - Attack - Competitor Remarketing | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 462,
-          "users": 323,
-          "bounceRate": 67.3,
-          "avgSessionDuration": 886.6
+          "sessions": 477,
+          "users": 319,
+          "bounceRate": 66.0,
+          "avgSessionDuration": 980.9
         },
         {
           "campaign": "120244894265620323",
           "source": "fb",
           "medium": "paid",
           "channel": "fb / paid",
-          "sessions": 306,
-          "users": 216,
-          "bounceRate": 51.6,
-          "avgSessionDuration": 4499.2
+          "sessions": 313,
+          "users": 220,
+          "bounceRate": 51.1,
+          "avgSessionDuration": 5186.6
         },
         {
           "campaign": "Service - Attack - Service Offers | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 234,
-          "users": 174,
-          "bounceRate": 27.4,
-          "avgSessionDuration": 3393.1
+          "sessions": 211,
+          "users": 156,
+          "bounceRate": 27.5,
+          "avgSessionDuration": 4565.8
         },
         {
           "campaign": "Service - Attack - Website Visitors | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 179,
-          "users": 133,
-          "bounceRate": 62.0,
-          "avgSessionDuration": 3094.4
+          "sessions": 180,
+          "users": 142,
+          "bounceRate": 67.2,
+          "avgSessionDuration": 1603.2
         },
         {
           "campaign": "*000109468*SEM_Brand_AS",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 123,
+          "sessions": 127,
           "users": 6,
-          "bounceRate": 39.0,
-          "avgSessionDuration": 280.7
-        },
-        {
-          "campaign": "120244894265620323",
-          "source": "an",
-          "medium": "paid",
-          "channel": "an / paid",
-          "sessions": 113,
-          "users": 99,
-          "bounceRate": 57.5,
-          "avgSessionDuration": 280.3
+          "bounceRate": 38.6,
+          "avgSessionDuration": 265.2
         },
         {
           "campaign": "120245716763220323",
           "source": "fb",
           "medium": "paid",
           "channel": "fb / paid",
-          "sessions": 106,
-          "users": 77,
-          "bounceRate": 43.4,
-          "avgSessionDuration": 679.4
+          "sessions": 100,
+          "users": 72,
+          "bounceRate": 46.0,
+          "avgSessionDuration": 713.5
+        },
+        {
+          "campaign": "120244894265620323",
+          "source": "an",
+          "medium": "paid",
+          "channel": "an / paid",
+          "sessions": 97,
+          "users": 87,
+          "bounceRate": 56.7,
+          "avgSessionDuration": 313.7
         },
         {
           "campaign": "120245716763220323",
           "source": "an",
           "medium": "paid",
           "channel": "an / paid",
-          "sessions": 69,
-          "users": 60,
-          "bounceRate": 55.1,
-          "avgSessionDuration": 4054.7
+          "sessions": 58,
+          "users": 50,
+          "bounceRate": 53.4,
+          "avgSessionDuration": 290.6
         }
       ],
       "hostnames": {
-        "total": 78609,
+        "total": 77330,
         "rows": [
           {
             "hostname": "brianharrisbmw.com",
-            "sessions": 77903,
-            "users": 51898,
+            "sessions": 76618,
+            "users": 50365,
             "share": 99.1
           },
           {
             "hostname": "(not set)",
-            "sessions": 680,
-            "users": 1632,
+            "sessions": 709,
+            "users": 1682,
             "share": 0.9
           },
           {
             "hostname": "",
-            "sessions": 25,
-            "users": 44,
+            "sessions": 2,
+            "users": 11,
             "share": 0.0
           },
           {
@@ -485,178 +485,177 @@
       "top_pages": [
         {
           "pagePath": "/",
-          "sessions": 22975,
-          "avgSessionDuration": 59.0,
+          "sessions": 23051,
+          "avgSessionDuration": 59.1,
           "bounceRate": 18.3,
-          "pageviews": 29254
+          "pageviews": 29320
         },
         {
           "pagePath": "/inventory",
-          "sessions": 22143,
-          "avgSessionDuration": 182.0,
-          "bounceRate": 20.6,
-          "pageviews": 75717
+          "sessions": 22144,
+          "avgSessionDuration": 181.9,
+          "bounceRate": 20.8,
+          "pageviews": 75459
         },
         {
           "pagePath": "/cars/bmw-x3",
-          "sessions": 6763,
-          "avgSessionDuration": 59.3,
-          "bounceRate": 70.2,
-          "pageviews": 8434
+          "sessions": 6772,
+          "avgSessionDuration": 59.4,
+          "bounceRate": 70.1,
+          "pageviews": 8476
         },
         {
           "pagePath": "/oil-change",
-          "sessions": 4208,
-          "avgSessionDuration": 60.8,
-          "bounceRate": 67.7,
-          "pageviews": 4877
+          "sessions": 4318,
+          "avgSessionDuration": 60.6,
+          "bounceRate": 66.8,
+          "pageviews": 5014
         },
         {
           "pagePath": "/cars/bmw-x5",
-          "sessions": 4049,
-          "avgSessionDuration": 94.8,
-          "bounceRate": 49.2,
-          "pageviews": 6549
+          "sessions": 4074,
+          "avgSessionDuration": 95.1,
+          "bounceRate": 49.1,
+          "pageviews": 6653
         },
         {
           "pagePath": "/cars/new-inventory",
-          "sessions": 3606,
-          "avgSessionDuration": 174.7,
-          "bounceRate": 12.3,
-          "pageviews": 12533
+          "sessions": 3589,
+          "avgSessionDuration": 170.6,
+          "bounceRate": 12.5,
+          "pageviews": 12455
         },
         {
           "pagePath": "/cars/bmw-certified",
-          "sessions": 2797,
-          "avgSessionDuration": 172.2,
-          "bounceRate": 8.1,
-          "pageviews": 8935
+          "sessions": 2776,
+          "avgSessionDuration": 171.2,
+          "bounceRate": 8.4,
+          "pageviews": 8803
         },
         {
           "pagePath": "/new-bmw-specials2",
-          "sessions": 2692,
-          "avgSessionDuration": 56.5,
-          "bounceRate": 18.5,
-          "pageviews": 3485
+          "sessions": 2729,
+          "avgSessionDuration": 54.5,
+          "bounceRate": 18.8,
+          "pageviews": 3544
         },
         {
           "pagePath": "/cars/new-530i",
-          "sessions": 2441,
-          "avgSessionDuration": 56.4,
+          "sessions": 2444,
+          "avgSessionDuration": 56.1,
           "bounceRate": 73.9,
-          "pageviews": 2868
+          "pageviews": 2879
         },
         {
           "pagePath": "/cars/new-330i",
-          "sessions": 2056,
-          "avgSessionDuration": 78.0,
-          "bounceRate": 60.1,
-          "pageviews": 2625
+          "sessions": 2064,
+          "avgSessionDuration": 77.8,
+          "bounceRate": 60.2,
+          "pageviews": 2633
         },
         {
           "pagePath": "/service",
-          "sessions": 1513,
-          "avgSessionDuration": 128.4,
+          "sessions": 1518,
+          "avgSessionDuration": 129.7,
           "bounceRate": 29.2,
-          "pageviews": 1718
+          "pageviews": 1725
         },
         {
-          "pagePath": "/about",
-          "sessions": 963,
-          "avgSessionDuration": 133.9,
-          "bounceRate": 22.3,
-          "pageviews": 999
+          "pagePath": "/cars/executive-demo",
+          "sessions": 964,
+          "avgSessionDuration": 111.6,
+          "bounceRate": 7.6,
+          "pageviews": 1746
         }
       ],
       "top_pages_30": [
         {
           "pagePath": "/",
-          "sessions": 8119,
-          "avgSessionDuration": 56.8,
-          "bounceRate": 20.7,
-          "pageviews": 10227
+          "sessions": 7930,
+          "avgSessionDuration": 56.7,
+          "bounceRate": 20.4,
+          "pageviews": 10147
         },
         {
           "pagePath": "/inventory",
-          "sessions": 7894,
-          "avgSessionDuration": 161.8,
-          "bounceRate": 26.3,
-          "pageviews": 24372
+          "sessions": 7832,
+          "avgSessionDuration": 159.5,
+          "bounceRate": 26.9,
+          "pageviews": 23729
         },
         {
           "pagePath": "/cars/bmw-x3",
-          "sessions": 2928,
-          "avgSessionDuration": 62.1,
+          "sessions": 2938,
+          "avgSessionDuration": 61.7,
           "bounceRate": 73.1,
-          "pageviews": 3478
+          "pageviews": 3487
         },
         {
           "pagePath": "/cars/new-530i",
-          "sessions": 2247,
+          "sessions": 2243,
           "avgSessionDuration": 53.7,
-          "bounceRate": 77.3,
-          "pageviews": 2526
+          "bounceRate": 77.5,
+          "pageviews": 2519
         },
         {
           "pagePath": "/oil-change",
-          "sessions": 1271,
-          "avgSessionDuration": 73.0,
-          "bounceRate": 63.7,
-          "pageviews": 1497
-        },
-        {
-          "pagePath": "/cars/new-inventory",
-          "sessions": 1171,
-          "avgSessionDuration": 161.6,
-          "bounceRate": 13.2,
-          "pageviews": 3985
+          "sessions": 1334,
+          "avgSessionDuration": 69.3,
+          "bounceRate": 61.6,
+          "pageviews": 1590
         },
         {
           "pagePath": "/new-bmw-specials2",
-          "sessions": 1114,
-          "avgSessionDuration": 47.4,
-          "bounceRate": 23.6,
-          "pageviews": 1435
+          "sessions": 1150,
+          "avgSessionDuration": 46.4,
+          "bounceRate": 24.2,
+          "pageviews": 1494
+        },
+        {
+          "pagePath": "/cars/new-inventory",
+          "sessions": 1124,
+          "avgSessionDuration": 161.2,
+          "bounceRate": 13.1,
+          "pageviews": 3915
         },
         {
           "pagePath": "/cars/bmw-certified",
-          "sessions": 869,
-          "avgSessionDuration": 163.8,
-          "bounceRate": 8.5,
-          "pageviews": 2687
+          "sessions": 861,
+          "avgSessionDuration": 161.8,
+          "bounceRate": 8.7,
+          "pageviews": 2621
         },
         {
           "pagePath": "/cars/bmw-x5",
-          "sessions": 583,
-          "avgSessionDuration": 121.2,
-          "bounceRate": 26.4,
-          "pageviews": 1428
-        },
-        {
-          "pagePath": "/service",
-          "sessions": 467,
-          "avgSessionDuration": 124.2,
-          "bounceRate": 27.4,
-          "pageviews": 526
+          "sessions": 556,
+          "avgSessionDuration": 131.1,
+          "bounceRate": 21.9,
+          "pageviews": 1422
         },
         {
           "pagePath": "/service-center",
-          "sessions": 442,
-          "avgSessionDuration": 48.1,
-          "bounceRate": 40.0,
-          "pageviews": 516
+          "sessions": 461,
+          "avgSessionDuration": 45.7,
+          "bounceRate": 39.7,
+          "pageviews": 536
+        },
+        {
+          "pagePath": "/service",
+          "sessions": 455,
+          "avgSessionDuration": 125.9,
+          "bounceRate": 25.3,
+          "pageviews": 513
         },
         {
           "pagePath": "/trade",
-          "sessions": 335,
-          "avgSessionDuration": 59.2,
-          "bounceRate": 51.3,
-          "pageviews": 389
+          "sessions": 354,
+          "avgSessionDuration": 57.0,
+          "bounceRate": 48.6,
+          "pageviews": 418
         }
       ],
       "weekly_current": {
         "labels": [
-          "202549",
           "202550",
           "202551",
           "202552",
@@ -709,10 +708,10 @@
           "202646",
           "202647",
           "202648",
-          "202649"
+          "202649",
+          "202650"
         ],
         "sessions": [
-          2290,
           5631,
           5084,
           4880,
@@ -765,7 +764,8 @@
           5051,
           6530,
           8449,
-          4816
+          6264,
+          537
         ]
       },
       "weekly_prior": {
@@ -826,7 +826,7 @@
           "202549"
         ],
         "sessions": [
-          2861,
+          784,
           5644,
           6128,
           6570,
@@ -879,228 +879,228 @@
           6171,
           5259,
           4275,
-          2468
+          4803
         ]
       }
     }
   },
   "audi_baton_rouge": {
     "q1_2026": {
-      "sessions": 63067,
-      "users": 55905,
-      "newUsers": 47281,
-      "pageviews": 107080,
+      "sessions": 62807,
+      "users": 55553,
+      "newUsers": 46867,
+      "pageviews": 107094,
       "pagesPerSession": 1.74,
       "bounceRate": 62.5,
-      "avgSessionDuration": 143.4,
+      "avgSessionDuration": 143.5,
       "engagementRate": 37.5,
-      "mobilePct": 59.1
+      "mobilePct": 59.8
     },
     "q1_prev": {
-      "sessions": 20711,
-      "users": 16012,
-      "newUsers": 10600,
-      "pageviews": 50990,
-      "pagesPerSession": 2.48,
-      "bounceRate": 20.8,
-      "avgSessionDuration": 244.5,
-      "engagementRate": 79.2,
-      "mobilePct": 62.9
+      "sessions": 20693,
+      "users": 16018,
+      "newUsers": 10624,
+      "pageviews": 51081,
+      "pagesPerSession": 2.49,
+      "bounceRate": 21.0,
+      "avgSessionDuration": 245.3,
+      "engagementRate": 79.0,
+      "mobilePct": 62.8
     },
     "last30": {
-      "sessions": 18145,
-      "users": 15580,
-      "newUsers": 12736,
-      "pageviews": 33643,
-      "pagesPerSession": 1.87,
-      "bounceRate": 58.2,
-      "avgSessionDuration": 163.5,
-      "engagementRate": 41.8,
-      "mobilePct": 66.4
+      "sessions": 16918,
+      "users": 14411,
+      "newUsers": 11675,
+      "pageviews": 32418,
+      "pagesPerSession": 1.92,
+      "bounceRate": 57.1,
+      "avgSessionDuration": 169.6,
+      "engagementRate": 42.9,
+      "mobilePct": 66.1
     },
     "last60": {
-      "sessions": 42321,
-      "users": 37247,
-      "newUsers": 31161,
-      "pageviews": 71748,
-      "pagesPerSession": 1.71,
+      "sessions": 41360,
+      "users": 36312,
+      "newUsers": 30279,
+      "pageviews": 70657,
+      "pagesPerSession": 1.73,
       "bounceRate": 61.4,
-      "avgSessionDuration": 145.7,
+      "avgSessionDuration": 147.3,
       "engagementRate": 38.6,
-      "mobilePct": 61.4
+      "mobilePct": 62.3
     },
     "last90": {
-      "sessions": 63067,
-      "users": 55905,
-      "newUsers": 47281,
-      "pageviews": 107080,
+      "sessions": 62807,
+      "users": 55553,
+      "newUsers": 46867,
+      "pageviews": 107094,
       "pagesPerSession": 1.74,
       "bounceRate": 62.5,
-      "avgSessionDuration": 143.4,
+      "avgSessionDuration": 143.5,
       "engagementRate": 37.5,
-      "mobilePct": 59.1
+      "mobilePct": 59.8
     },
     "mtd": {
-      "sessions": 1650,
-      "users": 1410,
-      "newUsers": 1153,
-      "pageviews": 3071,
-      "pagesPerSession": 1.86,
-      "bounceRate": 57.1,
-      "avgSessionDuration": 162.0,
-      "engagementRate": 42.9,
-      "mobilePct": 61.0
+      "sessions": 3119,
+      "users": 2653,
+      "newUsers": 2130,
+      "pageviews": 5954,
+      "pagesPerSession": 1.92,
+      "bounceRate": 56.7,
+      "avgSessionDuration": 158.5,
+      "engagementRate": 43.3,
+      "mobilePct": 63.7
     },
     "prev30": {
-      "sessions": 24176,
-      "users": 21667,
-      "newUsers": 18425,
-      "pageviews": 38105,
-      "pagesPerSession": 1.6,
-      "bounceRate": 63.5,
-      "avgSessionDuration": 132.8,
-      "engagementRate": 36.5,
-      "mobilePct": 57.9
+      "sessions": 24442,
+      "users": 21901,
+      "newUsers": 18604,
+      "pageviews": 38239,
+      "pagesPerSession": 1.58,
+      "bounceRate": 63.6,
+      "avgSessionDuration": 130.9,
+      "engagementRate": 36.4,
+      "mobilePct": 59.6
     },
     "prev60": {
-      "sessions": 38469,
-      "users": 34329,
-      "newUsers": 29358,
-      "pageviews": 68498,
-      "pagesPerSession": 1.81,
-      "bounceRate": 63.2,
-      "avgSessionDuration": 145.1,
-      "engagementRate": 36.8,
-      "mobilePct": 55.4
+      "sessions": 39458,
+      "users": 35262,
+      "newUsers": 30229,
+      "pageviews": 69610,
+      "pagesPerSession": 1.83,
+      "bounceRate": 62.6,
+      "avgSessionDuration": 145.2,
+      "engagementRate": 37.4,
+      "mobilePct": 55.1
     },
     "prev90": {
-      "sessions": 53824,
-      "users": 47626,
-      "newUsers": 40436,
-      "pageviews": 104513,
-      "pagesPerSession": 1.91,
+      "sessions": 53701,
+      "users": 47592,
+      "newUsers": 40434,
+      "pageviews": 103790,
+      "pagesPerSession": 1.9,
       "bounceRate": 62.1,
-      "avgSessionDuration": 151.4,
+      "avgSessionDuration": 151.3,
       "engagementRate": 37.9,
       "mobilePct": 56.3
     },
     "prev_mtd": {
-      "sessions": 3295,
-      "users": 2977,
-      "newUsers": 2522,
-      "pageviews": 4713,
-      "pagesPerSession": 1.42,
-      "bounceRate": 63.7,
-      "avgSessionDuration": 106.0,
-      "engagementRate": 36.3,
-      "mobilePct": 63.3
+      "sessions": 5944,
+      "users": 5326,
+      "newUsers": 4515,
+      "pageviews": 8855,
+      "pagesPerSession": 1.49,
+      "bounceRate": 64.0,
+      "avgSessionDuration": 112.1,
+      "engagementRate": 36.0,
+      "mobilePct": 68.0
     },
     "windows": {
       "last30": {
-        "start": "2026-11-04",
-        "end": "2026-12-03"
+        "start": "2026-11-07",
+        "end": "2026-12-06"
       },
       "last60": {
-        "start": "2026-10-05",
-        "end": "2026-12-03"
+        "start": "2026-10-08",
+        "end": "2026-12-06"
       },
       "last90": {
-        "start": "2026-09-05",
-        "end": "2026-12-03"
+        "start": "2026-09-08",
+        "end": "2026-12-06"
       },
       "mtd": {
         "start": "2026-12-01",
-        "end": "2026-12-04"
+        "end": "2026-12-07"
       },
       "prev_mtd": {
         "start": "2026-11-01",
-        "end": "2026-11-04"
+        "end": "2026-11-07"
       }
     },
     "sources": [
       {
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 16127,
-        "users": 13501
+        "sessions": 15734,
+        "users": 13187
       },
       {
         "source": "google",
         "medium": "cpc",
-        "sessions": 13587,
-        "users": 9343
+        "sessions": 13556,
+        "users": 9275
       },
       {
         "source": "google",
         "medium": "organic",
-        "sessions": 8742,
-        "users": 4232
+        "sessions": 8763,
+        "users": 4228
       },
       {
         "source": "cdn.flashtalking.com",
         "medium": "referral",
-        "sessions": 2853,
-        "users": 2815
-      },
-      {
-        "source": "ig",
-        "medium": "paid",
-        "sessions": 2575,
-        "users": 2421
+        "sessions": 2835,
+        "users": 2797
       },
       {
         "source": "WAFB",
         "medium": "GDM 360 Streaming",
-        "sessions": 2544,
-        "users": 2531
+        "sessions": 2607,
+        "users": 2595
       },
       {
-        "source": "fb",
+        "source": "ig",
         "medium": "paid",
-        "sessions": 2303,
-        "users": 2115
-      },
-      {
-        "source": "(not set)",
-        "medium": "(not set)",
-        "sessions": 2231,
-        "users": 2219
+        "sessions": 2585,
+        "users": 2431
       },
       {
         "source": "WAFB",
         "medium": "GDM 360 Display",
-        "sessions": 2223,
-        "users": 2097
+        "sessions": 2284,
+        "users": 2156
+      },
+      {
+        "source": "fb",
+        "medium": "paid",
+        "sessions": 2269,
+        "users": 2087
+      },
+      {
+        "source": "(not set)",
+        "medium": "(not set)",
+        "sessions": 2238,
+        "users": 2228
       },
       {
         "source": "autotrader.com",
         "medium": "social",
-        "sessions": 1397,
-        "users": 1065
+        "sessions": 1340,
+        "users": 1015
       },
       {
         "source": "imasdk.googleapis.com",
         "medium": "referral",
-        "sessions": 1148,
-        "users": 1148
+        "sessions": 1027,
+        "users": 1028
       },
       {
         "source": "bing",
         "medium": "organic",
-        "sessions": 957,
-        "users": 484
+        "sessions": 976,
+        "users": 489
       },
       {
         "source": "audiusa.com",
         "medium": "referral",
-        "sessions": 773,
-        "users": 463
+        "sessions": 778,
+        "users": 461
       },
       {
         "source": "newsletter",
         "medium": "email",
-        "sessions": 657,
-        "users": 478
+        "sessions": 660,
+        "users": 479
       },
       {
         "source": "Pinterest",
@@ -1111,8 +1111,8 @@
       {
         "source": "tpc.googlesyndication.com",
         "medium": "referral",
-        "sessions": 535,
-        "users": 534
+        "sessions": 539,
+        "users": 538
       },
       {
         "source": "trafficheap.cc",
@@ -1123,83 +1123,83 @@
       {
         "source": "yahoo",
         "medium": "organic",
-        "sessions": 249,
-        "users": 118
+        "sessions": 255,
+        "users": 120
+      },
+      {
+        "source": "louisianasaudihq",
+        "medium": "referral",
+        "sessions": 180,
+        "users": 13
       },
       {
         "source": "vinurl.com",
         "medium": "referral",
-        "sessions": 177,
-        "users": 86
-      },
-      {
-        "source": "facebook",
-        "medium": "paid",
-        "sessions": 168,
-        "users": 166
+        "sessions": 172,
+        "users": 83
       }
     ],
-    "mobile_pct": 66.4,
+    "mobile_pct": 66.1,
     "high_bounce": [
       {
         "pagePath": "/en/inventory/new",
-        "sessions": 3775,
+        "sessions": 3214,
         "bounceRate": 92.9,
-        "avgSessionDuration": 6.4
+        "avgSessionDuration": 5.5
       },
       {
         "pagePath": "/new-inventory/index.htm",
-        "sessions": 20,
-        "bounceRate": 80.0,
-        "avgSessionDuration": 0.9
-      },
-      {
-        "pagePath": "/used-inventory/index.htm",
-        "sessions": 24,
-        "bounceRate": 70.8,
-        "avgSessionDuration": 3.9
+        "sessions": 25,
+        "bounceRate": 76.0,
+        "avgSessionDuration": 24.6
       },
       {
         "pagePath": "/en",
         "sessions": 34,
-        "bounceRate": 70.6,
-        "avgSessionDuration": 50.0
-      },
-      {
-        "pagePath": "/inventory/New-2025-Audi-RS 7-WUAPDBF2XSN907631",
-        "sessions": 76,
-        "bounceRate": 63.2,
-        "avgSessionDuration": 20.1
-      },
-      {
-        "pagePath": "/inventory/Used-2021-CADILLAC-Escalade-1GYS4GKL5MR347753",
-        "sessions": 44,
-        "bounceRate": 61.4,
-        "avgSessionDuration": 8.0
+        "bounceRate": 67.6,
+        "avgSessionDuration": 73.7
       },
       {
         "pagePath": "/inventory/Used-2020-Lexus-GX 460-JTJAM7BX3L5248047",
         "sessions": 27,
-        "bounceRate": 59.3,
-        "avgSessionDuration": 7.6
+        "bounceRate": 66.7,
+        "avgSessionDuration": 6.0
+      },
+      {
+        "pagePath": "/inventory/New-2025-Audi-RS 7-WUAPDBF2XSN907631",
+        "sessions": 64,
+        "bounceRate": 65.6,
+        "avgSessionDuration": 23.3
+      },
+      {
+        "pagePath": "/inventory/Used-2021-CADILLAC-Escalade-1GYS4GKL5MR347753",
+        "sessions": 45,
+        "bounceRate": 62.2,
+        "avgSessionDuration": 7.8
+      },
+      {
+        "pagePath": "/used-inventory/index.htm",
+        "sessions": 21,
+        "bounceRate": 61.9,
+        "avgSessionDuration": 4.0
       },
       {
         "pagePath": "/en/service/service-scheduling",
-        "sessions": 56,
-        "bounceRate": 57.1,
-        "avgSessionDuration": 7.6
+        "sessions": 54,
+        "bounceRate": 59.3,
+        "avgSessionDuration": 6.9
+      },
+      {
+        "pagePath": "/en/inventory/vehicle",
+        "sessions": 45,
+        "bounceRate": 55.6,
+        "avgSessionDuration": 83.1
       },
       {
         "pagePath": "/en/service/service-scheduling/",
-        "sessions": 67,
-        "bounceRate": 55.2,
-        "avgSessionDuration": 300.3
-      },
-      {
-        "pagePath": "/audi-q5---pre-owned",
-        "sessions": 904,
-        "bounceRate": 52.9,
-        "avgSessionDuration": 80.2
+        "sessions": 63,
+        "bounceRate": 54.0,
+        "avgSessionDuration": 316.4
       },
       {
         "pagePath": "/sline-news-03",
@@ -1208,113 +1208,113 @@
         "avgSessionDuration": 31.8
       },
       {
-        "pagePath": "/all-new-audi-q5",
-        "sessions": 64,
-        "bounceRate": 51.6,
-        "avgSessionDuration": 40.9
+        "pagePath": "/audi-q5---pre-owned",
+        "sessions": 853,
+        "bounceRate": 51.2,
+        "avgSessionDuration": 83.2
       }
     ],
     "panels": {
       "campaigns": [
         {
-          "campaign": "(referral)",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 1254,
-          "users": 1088,
-          "bounceRate": 56.4,
-          "avgSessionDuration": 133.6
-        },
-        {
           "campaign": "Vehicle Inventory | Vehicle Ads",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 1155,
+          "sessions": 1046,
+          "users": 793,
+          "bounceRate": 26.0,
+          "avgSessionDuration": 220.5
+        },
+        {
+          "campaign": "(referral)",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 1015,
           "users": 888,
-          "bounceRate": 25.7,
-          "avgSessionDuration": 213.8
+          "bounceRate": 56.6,
+          "avgSessionDuration": 144.8
         },
         {
           "campaign": "Pre-Owned Q5 | Display",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 713,
-          "users": 406,
-          "bounceRate": 61.9,
-          "avgSessionDuration": 101.9
+          "sessions": 675,
+          "users": 392,
+          "bounceRate": 60.0,
+          "avgSessionDuration": 106.1
         },
         {
           "campaign": "Brand | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 560,
-          "users": 287,
+          "sessions": 543,
+          "users": 292,
           "bounceRate": 21.2,
-          "avgSessionDuration": 424.1
+          "avgSessionDuration": 414.5
         },
         {
           "campaign": "120249177425770114",
           "source": "ig",
           "medium": "paid",
           "channel": "ig / paid",
-          "sessions": 455,
-          "users": 437,
-          "bounceRate": 93.6,
-          "avgSessionDuration": 7.8
+          "sessions": 449,
+          "users": 429,
+          "bounceRate": 92.7,
+          "avgSessionDuration": 9.5
         },
         {
           "campaign": "120249177425770114",
           "source": "fb",
           "medium": "paid",
           "channel": "fb / paid",
-          "sessions": 418,
-          "users": 404,
-          "bounceRate": 81.8,
-          "avgSessionDuration": 35.4
-        },
-        {
-          "campaign": "ALL NEW Q3 Offers | Display",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 356,
-          "users": 296,
-          "bounceRate": 51.4,
-          "avgSessionDuration": 78.7
+          "sessions": 391,
+          "users": 377,
+          "bounceRate": 83.1,
+          "avgSessionDuration": 29.0
         },
         {
           "campaign": "120249177425770114#type=new",
           "source": "ig",
           "medium": "paid",
           "channel": "ig / paid",
-          "sessions": 326,
-          "users": 322,
-          "bounceRate": 91.1,
-          "avgSessionDuration": 23.4
+          "sessions": 346,
+          "users": 343,
+          "bounceRate": 91.3,
+          "avgSessionDuration": 18.5
+        },
+        {
+          "campaign": "ALL NEW Q3 Offers | Display",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 336,
+          "users": 272,
+          "bounceRate": 49.1,
+          "avgSessionDuration": 81.8
         },
         {
           "campaign": "Pre-Owned Q5 | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 185,
-          "users": 145,
-          "bounceRate": 18.9,
-          "avgSessionDuration": 325.7
+          "sessions": 174,
+          "users": 136,
+          "bounceRate": 18.4,
+          "avgSessionDuration": 337.8
         },
         {
           "campaign": "Sales Offers | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 149,
-          "users": 114,
-          "bounceRate": 24.8,
-          "avgSessionDuration": 226.5
+          "sessions": 152,
+          "users": 117,
+          "bounceRate": 23.7,
+          "avgSessionDuration": 224.4
         },
         {
           "campaign": "All-New 2027 Q9 | Paid Search",
@@ -1323,48 +1323,48 @@
           "channel": "google / cpc",
           "sessions": 140,
           "users": 120,
-          "bounceRate": 27.1,
-          "avgSessionDuration": 142.0
+          "bounceRate": 25.7,
+          "avgSessionDuration": 148.5
         },
         {
           "campaign": "Sales Offers - Conquest | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 123,
-          "users": 96,
-          "bounceRate": 25.2,
-          "avgSessionDuration": 258.2
+          "sessions": 121,
+          "users": 98,
+          "bounceRate": 26.4,
+          "avgSessionDuration": 262.7
         },
         {
           "campaign": "(not set)",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 105,
-          "users": 96,
-          "bounceRate": 72.4,
-          "avgSessionDuration": 45.1
+          "sessions": 94,
+          "users": 88,
+          "bounceRate": 71.3,
+          "avgSessionDuration": 47.7
         },
         {
           "campaign": "New Inventory - Q8 | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 89,
-          "users": 81,
-          "bounceRate": 14.6,
-          "avgSessionDuration": 221.0
+          "sessions": 86,
+          "users": 77,
+          "bounceRate": 15.1,
+          "avgSessionDuration": 220.4
         },
         {
           "campaign": "New Inventory - Q5 | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 82,
-          "users": 69,
-          "bounceRate": 22.0,
-          "avgSessionDuration": 192.5
+          "sessions": 79,
+          "users": 66,
+          "bounceRate": 24.1,
+          "avgSessionDuration": 198.0
         },
         {
           "campaign": "Service Offers | Paid Search",
@@ -1372,49 +1372,39 @@
           "medium": "cpc",
           "channel": "google / cpc",
           "sessions": 53,
-          "users": 39,
-          "bounceRate": 43.4,
-          "avgSessionDuration": 153.9
-        },
-        {
-          "campaign": "120248944154970114",
-          "source": "fb",
-          "medium": "paid",
-          "channel": "fb / paid",
-          "sessions": 48,
-          "users": 48,
-          "bounceRate": 95.8,
-          "avgSessionDuration": 7.8
+          "users": 38,
+          "bounceRate": 50.9,
+          "avgSessionDuration": 174.3
         },
         {
           "campaign": "New Inventory - Q7 | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 48,
-          "users": 33,
-          "bounceRate": 27.1,
-          "avgSessionDuration": 256.3
-        },
-        {
-          "campaign": "New Inventory - Secondary Models | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 41,
-          "users": 34,
-          "bounceRate": 24.4,
-          "avgSessionDuration": 210.1
+          "sessions": 51,
+          "users": 37,
+          "bounceRate": 21.6,
+          "avgSessionDuration": 314.7
         },
         {
           "campaign": "Service | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 40,
-          "users": 33,
-          "bounceRate": 15.0,
-          "avgSessionDuration": 224.9
+          "sessions": 42,
+          "users": 34,
+          "bounceRate": 14.3,
+          "avgSessionDuration": 218.5
+        },
+        {
+          "campaign": "New Inventory - Secondary Models | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 37,
+          "users": 29,
+          "bounceRate": 27.0,
+          "avgSessionDuration": 220.9
         },
         {
           "campaign": "Locations | Paid Search",
@@ -1423,33 +1413,33 @@
           "channel": "google / cpc",
           "sessions": 34,
           "users": 12,
-          "bounceRate": 41.2,
-          "avgSessionDuration": 328.5
+          "bounceRate": 38.2,
+          "avgSessionDuration": 341.9
         },
         {
-          "campaign": "120249180407170114",
+          "campaign": "120248944154970114",
           "source": "fb",
           "medium": "paid",
           "channel": "fb / paid",
-          "sessions": 32,
-          "users": 32,
-          "bounceRate": 96.9,
-          "avgSessionDuration": 2.2
+          "sessions": 18,
+          "users": 18,
+          "bounceRate": 94.4,
+          "avgSessionDuration": 3.3
         }
       ],
       "hostnames": {
-        "total": 61527,
+        "total": 61696,
         "rows": [
           {
             "hostname": "audibatonrouge.com",
-            "sessions": 60011,
-            "users": 46311,
+            "sessions": 60183,
+            "users": 46006,
             "share": 97.5
           },
           {
             "hostname": "www.audibatonrougela.com",
-            "sessions": 1507,
-            "users": 885,
+            "sessions": 1503,
+            "users": 877,
             "share": 2.4
           },
           {
@@ -1460,8 +1450,8 @@
           },
           {
             "hostname": "www.audibatonrouge.com",
-            "sessions": 2,
-            "users": 2,
+            "sessions": 3,
+            "users": 3,
             "share": 0.0
           }
         ]
@@ -1469,178 +1459,177 @@
       "top_pages": [
         {
           "pagePath": "/",
-          "sessions": 17220,
-          "avgSessionDuration": 65.3,
-          "bounceRate": 43.0,
-          "pageviews": 21612
+          "sessions": 17195,
+          "avgSessionDuration": 65.7,
+          "bounceRate": 42.3,
+          "pageviews": 21573
         },
         {
           "pagePath": "/inventory",
-          "sessions": 14339,
-          "avgSessionDuration": 163.8,
+          "sessions": 14405,
+          "avgSessionDuration": 163.1,
           "bounceRate": 32.0,
-          "pageviews": 15723
+          "pageviews": 15643
         },
         {
           "pagePath": "/en/inventory/new",
-          "sessions": 12553,
-          "avgSessionDuration": 8.4,
+          "sessions": 12526,
+          "avgSessionDuration": 8.5,
           "bounceRate": 90.4,
-          "pageviews": 12899
+          "pageviews": 12865
         },
         {
           "pagePath": "/cars/used-inventory",
-          "sessions": 2386,
-          "avgSessionDuration": 213.8,
-          "bounceRate": 11.0,
-          "pageviews": 2728
+          "sessions": 2396,
+          "avgSessionDuration": 217.0,
+          "bounceRate": 11.1,
+          "pageviews": 2746
         },
         {
           "pagePath": "/audi-q5---pre-owned",
-          "sessions": 2247,
-          "avgSessionDuration": 85.4,
-          "bounceRate": 61.2,
-          "pageviews": 2898
+          "sessions": 2323,
+          "avgSessionDuration": 85.1,
+          "bounceRate": 60.8,
+          "pageviews": 3000
         },
         {
           "pagePath": "/audi-baton-rouge-special-offers",
-          "sessions": 1865,
-          "avgSessionDuration": 74.0,
+          "sessions": 1892,
+          "avgSessionDuration": 73.9,
           "bounceRate": 27.7,
-          "pageviews": 2397
+          "pageviews": 2437
         },
         {
           "pagePath": "/en/inventory/vehicle/",
-          "sessions": 1146,
-          "avgSessionDuration": 317.5,
-          "bounceRate": 30.8,
-          "pageviews": 3418
+          "sessions": 1149,
+          "avgSessionDuration": 308.3,
+          "bounceRate": 31.1,
+          "pageviews": 3409
         },
         {
           "pagePath": "/collections/certified-pre-owned",
-          "sessions": 976,
-          "avgSessionDuration": 79.0,
+          "sessions": 974,
+          "avgSessionDuration": 78.5,
           "bounceRate": 7.9,
-          "pageviews": 1119
+          "pageviews": 1116
         },
         {
           "pagePath": "/pre-owned-specials",
-          "sessions": 902,
-          "avgSessionDuration": 71.8,
-          "bounceRate": 6.7,
-          "pageviews": 1055
+          "sessions": 901,
+          "avgSessionDuration": 73.2,
+          "bounceRate": 6.4,
+          "pageviews": 1058
         },
         {
           "pagePath": "/service",
-          "sessions": 708,
-          "avgSessionDuration": 192.6,
-          "bounceRate": 21.2,
-          "pageviews": 837
+          "sessions": 712,
+          "avgSessionDuration": 193.0,
+          "bounceRate": 20.6,
+          "pageviews": 842
         },
         {
           "pagePath": "/all-new-2027-audi-q9",
-          "sessions": 678,
-          "avgSessionDuration": 60.1,
-          "bounceRate": 35.4,
-          "pageviews": 817
+          "sessions": 697,
+          "avgSessionDuration": 61.0,
+          "bounceRate": 35.2,
+          "pageviews": 837
         },
         {
-          "pagePath": "/cars/new-q5s",
-          "sessions": 631,
-          "avgSessionDuration": 85.3,
-          "bounceRate": 19.3,
-          "pageviews": 733
+          "pagePath": "/service-center",
+          "sessions": 635,
+          "avgSessionDuration": 86.1,
+          "bounceRate": 4.3,
+          "pageviews": 2259
         }
       ],
       "top_pages_30": [
         {
           "pagePath": "/",
-          "sessions": 4906,
-          "avgSessionDuration": 64.7,
-          "bounceRate": 41.6,
-          "pageviews": 6193
+          "sessions": 4941,
+          "avgSessionDuration": 62.7,
+          "bounceRate": 42.3,
+          "pageviews": 6197
         },
         {
           "pagePath": "/inventory",
-          "sessions": 4609,
-          "avgSessionDuration": 159.8,
-          "bounceRate": 30.7,
-          "pageviews": 5060
+          "sessions": 4271,
+          "avgSessionDuration": 166.1,
+          "bounceRate": 28.3,
+          "pageviews": 4770
         },
         {
           "pagePath": "/en/inventory/new",
-          "sessions": 3775,
-          "avgSessionDuration": 6.4,
+          "sessions": 3214,
+          "avgSessionDuration": 5.5,
           "bounceRate": 92.9,
-          "pageviews": 3805
+          "pageviews": 3264
         },
         {
           "pagePath": "/audi-q5---pre-owned",
-          "sessions": 904,
-          "avgSessionDuration": 80.2,
-          "bounceRate": 52.9,
-          "pageviews": 1179
+          "sessions": 853,
+          "avgSessionDuration": 83.2,
+          "bounceRate": 51.2,
+          "pageviews": 1138
         },
         {
           "pagePath": "/cars/used-inventory",
-          "sessions": 793,
-          "avgSessionDuration": 207.1,
-          "bounceRate": 12.7,
-          "pageviews": 895
+          "sessions": 807,
+          "avgSessionDuration": 205.9,
+          "bounceRate": 11.3,
+          "pageviews": 929
         },
         {
           "pagePath": "/audi-baton-rouge-special-offers",
-          "sessions": 781,
-          "avgSessionDuration": 72.6,
-          "bounceRate": 31.9,
-          "pageviews": 1007
+          "sessions": 772,
+          "avgSessionDuration": 74.1,
+          "bounceRate": 31.5,
+          "pageviews": 1000
         },
         {
           "pagePath": "/en/inventory/vehicle/",
-          "sessions": 430,
-          "avgSessionDuration": 320.9,
-          "bounceRate": 32.8,
-          "pageviews": 1236
-        },
-        {
-          "pagePath": "/pre-owned-specials",
-          "sessions": 305,
-          "avgSessionDuration": 87.9,
-          "bounceRate": 5.9,
-          "pageviews": 376
+          "sessions": 412,
+          "avgSessionDuration": 332.8,
+          "bounceRate": 33.0,
+          "pageviews": 1195
         },
         {
           "pagePath": "/collections/certified-pre-owned",
-          "sessions": 304,
-          "avgSessionDuration": 53.7,
-          "bounceRate": 6.6,
-          "pageviews": 346
+          "sessions": 295,
+          "avgSessionDuration": 47.7,
+          "bounceRate": 7.1,
+          "pageviews": 340
+        },
+        {
+          "pagePath": "/pre-owned-specials",
+          "sessions": 295,
+          "avgSessionDuration": 89.5,
+          "bounceRate": 5.1,
+          "pageviews": 369
         },
         {
           "pagePath": "/cars/new-q5s",
-          "sessions": 248,
-          "avgSessionDuration": 83.4,
+          "sessions": 243,
+          "avgSessionDuration": 78.3,
           "bounceRate": 21.0,
-          "pageviews": 293
+          "pageviews": 283
         },
         {
           "pagePath": "/all-new-2027-audi-q9",
-          "sessions": 236,
-          "avgSessionDuration": 50.3,
-          "bounceRate": 26.3,
-          "pageviews": 286
+          "sessions": 234,
+          "avgSessionDuration": 57.3,
+          "bounceRate": 25.6,
+          "pageviews": 283
         },
         {
           "pagePath": "/service",
-          "sessions": 233,
-          "avgSessionDuration": 209.4,
-          "bounceRate": 17.6,
-          "pageviews": 278
+          "sessions": 227,
+          "avgSessionDuration": 204.8,
+          "bounceRate": 16.3,
+          "pageviews": 267
         }
       ],
       "weekly_current": {
         "labels": [
-          "202549",
           "202550",
           "202551",
           "202552",
@@ -1693,10 +1682,10 @@
           "202646",
           "202647",
           "202648",
-          "202649"
+          "202649",
+          "202650"
         ],
         "sessions": [
-          639,
           1269,
           1656,
           2373,
@@ -1749,7 +1738,8 @@
           4779,
           4147,
           3375,
-          2520
+          3534,
+          453
         ]
       },
       "weekly_prior": {
@@ -1810,7 +1800,7 @@
           "202549"
         ],
         "sessions": [
-          2134,
+          542,
           3644,
           3798,
           3504,
@@ -1863,168 +1853,168 @@
           1734,
           1607,
           1319,
-          847
+          1484
         ]
       }
     }
   },
   "bmw_jackson": {
     "q1_2026": {
-      "sessions": 67338,
-      "users": 60075,
-      "newUsers": 41465,
-      "pageviews": 140562,
-      "pagesPerSession": 2.11,
-      "bounceRate": 54.6,
-      "avgSessionDuration": 145.8,
-      "engagementRate": 45.4,
+      "sessions": 66930,
+      "users": 59644,
+      "newUsers": 40986,
+      "pageviews": 140056,
+      "pagesPerSession": 2.13,
+      "bounceRate": 54.1,
+      "avgSessionDuration": 148.8,
+      "engagementRate": 45.9,
       "mobilePct": 76.7
     },
     "q1_prev": {
-      "sessions": 49199,
-      "users": 42579,
-      "newUsers": 33105,
-      "pageviews": 134563,
+      "sessions": 49590,
+      "users": 42894,
+      "newUsers": 33383,
+      "pageviews": 135038,
       "pagesPerSession": 2.75,
-      "bounceRate": 40.8,
-      "avgSessionDuration": 242.5,
-      "engagementRate": 59.2,
-      "mobilePct": 68.5
+      "bounceRate": 41.3,
+      "avgSessionDuration": 243.5,
+      "engagementRate": 58.7,
+      "mobilePct": 68.2
     },
     "last30": {
-      "sessions": 19337,
-      "users": 16872,
-      "newUsers": 11253,
-      "pageviews": 40919,
+      "sessions": 19711,
+      "users": 17194,
+      "newUsers": 11628,
+      "pageviews": 40952,
       "pagesPerSession": 2.12,
-      "bounceRate": 52.0,
-      "avgSessionDuration": 164.4,
-      "engagementRate": 48.0,
-      "mobilePct": 77.5
+      "bounceRate": 53.1,
+      "avgSessionDuration": 166.6,
+      "engagementRate": 46.9,
+      "mobilePct": 78.1
     },
     "last60": {
-      "sessions": 39506,
-      "users": 35066,
-      "newUsers": 23127,
-      "pageviews": 86559,
-      "pagesPerSession": 2.23,
-      "bounceRate": 50.3,
-      "avgSessionDuration": 163.6,
-      "engagementRate": 49.7,
-      "mobilePct": 75.7
+      "sessions": 39910,
+      "users": 35368,
+      "newUsers": 23339,
+      "pageviews": 86117,
+      "pagesPerSession": 2.19,
+      "bounceRate": 51.3,
+      "avgSessionDuration": 163.1,
+      "engagementRate": 48.7,
+      "mobilePct": 76.6
     },
     "last90": {
-      "sessions": 67338,
-      "users": 60075,
-      "newUsers": 41465,
-      "pageviews": 140562,
-      "pagesPerSession": 2.11,
-      "bounceRate": 54.6,
-      "avgSessionDuration": 145.8,
-      "engagementRate": 45.4,
+      "sessions": 66930,
+      "users": 59644,
+      "newUsers": 40986,
+      "pageviews": 140056,
+      "pagesPerSession": 2.13,
+      "bounceRate": 54.1,
+      "avgSessionDuration": 148.8,
+      "engagementRate": 45.9,
       "mobilePct": 76.7
     },
     "mtd": {
-      "sessions": 1891,
-      "users": 1675,
-      "newUsers": 1095,
-      "pageviews": 4032,
-      "pagesPerSession": 2.13,
-      "bounceRate": 53.8,
-      "avgSessionDuration": 165.1,
-      "engagementRate": 46.2,
-      "mobilePct": 73.9
+      "sessions": 4028,
+      "users": 3513,
+      "newUsers": 2367,
+      "pageviews": 8182,
+      "pagesPerSession": 2.03,
+      "bounceRate": 55.1,
+      "avgSessionDuration": 164.5,
+      "engagementRate": 44.9,
+      "mobilePct": 78.4
     },
     "prev30": {
-      "sessions": 20169,
-      "users": 18194,
-      "newUsers": 11874,
-      "pageviews": 45640,
-      "pagesPerSession": 2.26,
-      "bounceRate": 49.9,
-      "avgSessionDuration": 158.1,
-      "engagementRate": 50.1,
-      "mobilePct": 74.2
+      "sessions": 20199,
+      "users": 18174,
+      "newUsers": 11711,
+      "pageviews": 45165,
+      "pagesPerSession": 2.22,
+      "bounceRate": 50.3,
+      "avgSessionDuration": 157.8,
+      "engagementRate": 49.7,
+      "mobilePct": 75.0
     },
     "prev60": {
-      "sessions": 57121,
-      "users": 50874,
-      "newUsers": 37307,
-      "pageviews": 111514,
-      "pagesPerSession": 1.95,
-      "bounceRate": 62.0,
-      "avgSessionDuration": 123.8,
-      "engagementRate": 38.0,
-      "mobilePct": 77.6
+      "sessions": 56101,
+      "users": 49968,
+      "newUsers": 36602,
+      "pageviews": 110372,
+      "pagesPerSession": 1.96,
+      "bounceRate": 61.8,
+      "avgSessionDuration": 123.7,
+      "engagementRate": 38.2,
+      "mobilePct": 77.3
     },
     "prev90": {
-      "sessions": 87205,
-      "users": 76996,
-      "newUsers": 55565,
-      "pageviews": 177742,
-      "pagesPerSession": 2.03,
-      "bounceRate": 60.4,
-      "avgSessionDuration": 131.3,
-      "engagementRate": 39.6,
-      "mobilePct": 74.0
+      "sessions": 86895,
+      "users": 76798,
+      "newUsers": 55537,
+      "pageviews": 176098,
+      "pagesPerSession": 2.01,
+      "bounceRate": 60.7,
+      "avgSessionDuration": 129.0,
+      "engagementRate": 39.3,
+      "mobilePct": 74.4
     },
     "prev_mtd": {
-      "sessions": 2585,
-      "users": 2291,
-      "newUsers": 1457,
-      "pageviews": 5564,
-      "pagesPerSession": 2.16,
-      "bounceRate": 50.3,
-      "avgSessionDuration": 161.6,
-      "engagementRate": 49.7,
+      "sessions": 4248,
+      "users": 3711,
+      "newUsers": 2259,
+      "pageviews": 9445,
+      "pagesPerSession": 2.26,
+      "bounceRate": 47.0,
+      "avgSessionDuration": 170.6,
+      "engagementRate": 53.0,
       "mobilePct": 76.6
     },
     "windows": {
       "last30": {
-        "start": "2026-11-04",
-        "end": "2026-12-03"
+        "start": "2026-11-07",
+        "end": "2026-12-06"
       },
       "last60": {
-        "start": "2026-10-05",
-        "end": "2026-12-03"
+        "start": "2026-10-08",
+        "end": "2026-12-06"
       },
       "last90": {
-        "start": "2026-09-05",
-        "end": "2026-12-03"
+        "start": "2026-09-08",
+        "end": "2026-12-06"
       },
       "mtd": {
         "start": "2026-12-01",
-        "end": "2026-12-04"
+        "end": "2026-12-07"
       },
       "prev_mtd": {
         "start": "2026-11-01",
-        "end": "2026-11-04"
+        "end": "2026-11-07"
       }
     },
     "sources": [
       {
         "source": "google",
         "medium": "cpc",
-        "sessions": 35287,
-        "users": 24492
+        "sessions": 35140,
+        "users": 24359
       },
       {
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 15357,
-        "users": 11910
+        "sessions": 14837,
+        "users": 11588
       },
       {
         "source": "google",
         "medium": "organic",
-        "sessions": 9875,
-        "users": 4809
+        "sessions": 9845,
+        "users": 4782
       },
       {
         "source": "facebook",
         "medium": "cpc",
         "sessions": 3341,
-        "users": 2447
+        "users": 2408
       },
       {
         "source": "bing",
@@ -2035,44 +2025,44 @@
       {
         "source": "(data not available)",
         "medium": "(data not available)",
-        "sessions": 331,
-        "users": 312
+        "sessions": 336,
+        "users": 317
       },
       {
         "source": "(not set)",
         "medium": "(not set)",
-        "sessions": 304,
-        "users": 1065
+        "sessions": 316,
+        "users": 1090
       },
       {
         "source": "autotrader.com",
         "medium": "referral",
-        "sessions": 290,
-        "users": 186
+        "sessions": 308,
+        "users": 187
       },
       {
         "source": "app.podium.com",
         "medium": "referral",
-        "sessions": 259,
+        "sessions": 263,
         "users": 5
       },
       {
         "source": "facebook.com",
         "medium": "referral",
-        "sessions": 230,
-        "users": 202
+        "sessions": 243,
+        "users": 218
       },
       {
         "source": "yahoo",
         "medium": "organic",
         "sessions": 230,
-        "users": 124
+        "users": 125
       },
       {
         "source": "bmwusa.com",
         "medium": "referral",
-        "sessions": 190,
-        "users": 119
+        "sessions": 192,
+        "users": 120
       },
       {
         "source": "ntp.msn.com",
@@ -2083,47 +2073,47 @@
       {
         "source": "chatgpt.com",
         "medium": "ai-assistant",
-        "sessions": 127,
+        "sessions": 128,
         "users": 92
-      },
-      {
-        "source": "duckduckgo",
-        "medium": "organic",
-        "sessions": 106,
-        "users": 64
-      },
-      {
-        "source": "newsletter",
-        "medium": "email",
-        "sessions": 88,
-        "users": 65
-      },
-      {
-        "source": "jlemail",
-        "medium": "email1",
-        "sessions": 74,
-        "users": 43
       },
       {
         "source": "m.facebook.com",
         "medium": "referral",
-        "sessions": 74,
-        "users": 72
+        "sessions": 125,
+        "users": 124
+      },
+      {
+        "source": "duckduckgo",
+        "medium": "organic",
+        "sessions": 101,
+        "users": 62
+      },
+      {
+        "source": "newsletter",
+        "medium": "email",
+        "sessions": 95,
+        "users": 66
+      },
+      {
+        "source": "jlemail",
+        "medium": "email1",
+        "sessions": 76,
+        "users": 45
       },
       {
         "source": "visor.vin",
         "medium": "referral",
-        "sessions": 69,
-        "users": 45
+        "sessions": 72,
+        "users": 47
       },
       {
         "source": "reynolds",
         "medium": "email",
-        "sessions": 60,
-        "users": 58
+        "sessions": 61,
+        "users": 59
       }
     ],
-    "mobile_pct": 77.5,
+    "mobile_pct": 78.1,
     "high_bounce": [
       {
         "pagePath": "/inventory/Used-2026-BMW-X7-M60i-5UX33EM02T9071355",
@@ -2132,70 +2122,70 @@
         "avgSessionDuration": 71.3
       },
       {
-        "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP00T9643720",
-        "sessions": 88,
-        "bounceRate": 65.9,
-        "avgSessionDuration": 80.3
-      },
-      {
         "pagePath": "/blog/master-your-new-bmw-x3",
-        "sessions": 35,
-        "bounceRate": 65.7,
-        "avgSessionDuration": 203.1
-      },
-      {
-        "pagePath": "/cars/new-x3",
-        "sessions": 1142,
-        "bounceRate": 65.5,
-        "avgSessionDuration": 83.1
-      },
-      {
-        "pagePath": "/cars/new-3-series",
-        "sessions": 103,
-        "bounceRate": 65.0,
-        "avgSessionDuration": 44.8
+        "sessions": 33,
+        "bounceRate": 66.7,
+        "avgSessionDuration": 214.9
       },
       {
         "pagePath": "/cars/new-x5",
-        "sessions": 1616,
-        "bounceRate": 64.9,
-        "avgSessionDuration": 109.4
-      },
-      {
-        "pagePath": "/oil-change",
-        "sessions": 1287,
-        "bounceRate": 64.2,
+        "sessions": 1774,
+        "bounceRate": 65.6,
         "avgSessionDuration": 104.7
       },
       {
+        "pagePath": "/cars/new-x3",
+        "sessions": 1298,
+        "bounceRate": 64.9,
+        "avgSessionDuration": 83.8
+      },
+      {
+        "pagePath": "/oil-change",
+        "sessions": 1341,
+        "bounceRate": 64.4,
+        "avgSessionDuration": 102.0
+      },
+      {
         "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP04T9658785",
-        "sessions": 332,
-        "bounceRate": 63.3,
-        "avgSessionDuration": 114.9
+        "sessions": 366,
+        "bounceRate": 63.9,
+        "avgSessionDuration": 114.5
+      },
+      {
+        "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP00T9643720",
+        "sessions": 96,
+        "bounceRate": 63.5,
+        "avgSessionDuration": 104.7
+      },
+      {
+        "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP01T9655410",
+        "sessions": 21,
+        "bounceRate": 61.9,
+        "avgSessionDuration": 71.5
       },
       {
         "pagePath": "/inventory/New-2027-BMW-X5-40-5UX63JF09V9648548",
-        "sessions": 904,
-        "bounceRate": 61.6,
-        "avgSessionDuration": 63.8
-      },
-      {
-        "pagePath": "/inventory/New-2027-BMW-X5-40-5UX53JF0XV9671199",
-        "sessions": 56,
-        "bounceRate": 60.7,
-        "avgSessionDuration": 51.4
+        "sessions": 886,
+        "bounceRate": 61.4,
+        "avgSessionDuration": 64.4
       },
       {
         "pagePath": "/inventory/Used-2022-Honda-Pilot-EX-L-5FNYF5H50NB002094",
-        "sessions": 259,
-        "bounceRate": 59.8,
-        "avgSessionDuration": 89.9
+        "sessions": 328,
+        "bounceRate": 61.0,
+        "avgSessionDuration": 102.1
       },
       {
-        "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP02T9590227",
-        "sessions": 161,
-        "bounceRate": 58.4,
-        "avgSessionDuration": 50.8
+        "pagePath": "/cars/new-3-series",
+        "sessions": 101,
+        "bounceRate": 59.4,
+        "avgSessionDuration": 51.8
+      },
+      {
+        "pagePath": "/inventory/Used-2024-INFINITI-QX60-PURE-5N1DL1ES8RC359032",
+        "sessions": 57,
+        "bounceRate": 57.9,
+        "avgSessionDuration": 86.6
       }
     ],
     "panels": {
@@ -2205,271 +2195,271 @@
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 1771,
-          "users": 1365,
-          "bounceRate": 51.6,
-          "avgSessionDuration": 119.1
+          "sessions": 1844,
+          "users": 1410,
+          "bounceRate": 52.8,
+          "avgSessionDuration": 124.5
         },
         {
           "campaign": "Attack - New Inventory - X5 | Vehicle Listing Ads",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 1701,
-          "users": 1384,
-          "bounceRate": 62.7,
-          "avgSessionDuration": 78.8
+          "sessions": 1685,
+          "users": 1368,
+          "bounceRate": 64.7,
+          "avgSessionDuration": 85.6
         },
         {
           "campaign": "Attack - New Inventory - X5 | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 1217,
-          "users": 1092,
-          "bounceRate": 73.5,
-          "avgSessionDuration": 182.7
-        },
-        {
-          "campaign": "Attack - New Inventory - X3 | Vehicle Listing Ads",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 1133,
-          "users": 963,
-          "bounceRate": 55.1,
-          "avgSessionDuration": 98.5
+          "sessions": 1370,
+          "users": 1226,
+          "bounceRate": 74.0,
+          "avgSessionDuration": 168.4
         },
         {
           "campaign": "Attack - Used Inventory | Vehicle Listing Ads",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 1128,
-          "users": 828,
-          "bounceRate": 48.9,
-          "avgSessionDuration": 124.3
+          "sessions": 1164,
+          "users": 859,
+          "bounceRate": 51.4,
+          "avgSessionDuration": 128.5
+        },
+        {
+          "campaign": "Attack - New Inventory - X3 | Vehicle Listing Ads",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 1134,
+          "users": 965,
+          "bounceRate": 55.9,
+          "avgSessionDuration": 115.1
         },
         {
           "campaign": "Attack - New Inventory - X3 | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 723,
-          "users": 661,
-          "bounceRate": 71.2,
-          "avgSessionDuration": 79.1
+          "sessions": 823,
+          "users": 747,
+          "bounceRate": 69.5,
+          "avgSessionDuration": 87.6
         },
         {
           "campaign": "Service - Attack - Competitors | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 587,
-          "users": 459,
-          "bounceRate": 76.1,
-          "avgSessionDuration": 84.9
-        },
-        {
-          "campaign": "Attack - OEM | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 483,
-          "users": 366,
-          "bounceRate": 21.9,
-          "avgSessionDuration": 283.3
+          "sessions": 610,
+          "users": 484,
+          "bounceRate": 78.4,
+          "avgSessionDuration": 69.5
         },
         {
           "campaign": "Attack - New Inventory - X7 | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 465,
-          "users": 431,
-          "bounceRate": 63.4,
-          "avgSessionDuration": 97.2
+          "sessions": 512,
+          "users": 470,
+          "bounceRate": 61.5,
+          "avgSessionDuration": 109.8
+        },
+        {
+          "campaign": "Attack - OEM | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 485,
+          "users": 378,
+          "bounceRate": 21.4,
+          "avgSessionDuration": 290.2
         },
         {
           "campaign": "Service - Attack - Remarketing | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 419,
-          "users": 197,
-          "bounceRate": 65.4,
-          "avgSessionDuration": 151.7
+          "sessions": 420,
+          "users": 198,
+          "bounceRate": 66.0,
+          "avgSessionDuration": 145.6
         },
         {
           "campaign": "Service - Attack - In-Market | Demand Gen",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 358,
-          "users": 306,
-          "bounceRate": 51.4,
-          "avgSessionDuration": 154.1
-        },
-        {
-          "campaign": "Attack - Brand | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 296,
-          "users": 194,
-          "bounceRate": 15.2,
-          "avgSessionDuration": 361.0
+          "sessions": 386,
+          "users": 327,
+          "bounceRate": 49.0,
+          "avgSessionDuration": 175.1
         },
         {
           "campaign": "Attack - New Dynamic VIN - In-Market",
           "source": "facebook",
           "medium": "cpc",
           "channel": "facebook / cpc",
-          "sessions": 281,
-          "users": 228,
-          "bounceRate": 56.9,
-          "avgSessionDuration": 168.6
+          "sessions": 296,
+          "users": 223,
+          "bounceRate": 57.4,
+          "avgSessionDuration": 170.3
+        },
+        {
+          "campaign": "Attack - Brand | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 295,
+          "users": 193,
+          "bounceRate": 15.9,
+          "avgSessionDuration": 334.7
         },
         {
           "campaign": "Attack - Used Dynamic VIN - In-Market",
           "source": "facebook",
           "medium": "cpc",
           "channel": "facebook / cpc",
-          "sessions": 273,
-          "users": 231,
-          "bounceRate": 57.9,
-          "avgSessionDuration": 76.4
+          "sessions": 256,
+          "users": 216,
+          "bounceRate": 58.6,
+          "avgSessionDuration": 81.4
         },
         {
           "campaign": "Service - Attack - Service Offers | Paid Search",
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 171,
-          "users": 128,
-          "bounceRate": 31.6,
-          "avgSessionDuration": 232.0
-        },
-        {
-          "campaign": "Attack - Used Inventory | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 135,
-          "users": 104,
-          "bounceRate": 31.9,
-          "avgSessionDuration": 150.6
+          "sessions": 170,
+          "users": 123,
+          "bounceRate": 34.7,
+          "avgSessionDuration": 223.1
         },
         {
           "campaign": "00-ALL-NA_RTN_Retatgeting_New-X5__AttackNewInventoryRemarketing&PageEngagersMeta",
           "source": "facebook",
           "medium": "cpc",
           "channel": "facebook / cpc",
-          "sessions": 123,
-          "users": 85,
-          "bounceRate": 70.7,
-          "avgSessionDuration": 49.5
+          "sessions": 146,
+          "users": 106,
+          "bounceRate": 67.8,
+          "avgSessionDuration": 49.7
+        },
+        {
+          "campaign": "Attack - Used Inventory | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 134,
+          "users": 106,
+          "bounceRate": 33.6,
+          "avgSessionDuration": 127.6
         },
         {
           "campaign": "00-ALL-NA_RTN_Retatgeting_New-X3__AttackNewInventoryRemarketing&PageEngagersMeta",
           "source": "facebook",
           "medium": "cpc",
           "channel": "facebook / cpc",
-          "sessions": 75,
-          "users": 61,
-          "bounceRate": 65.3,
-          "avgSessionDuration": 117.1
-        },
-        {
-          "campaign": "Attack - New Inventory - X3 | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 65,
-          "users": 42,
-          "bounceRate": 38.5,
-          "avgSessionDuration": 283.1
-        },
-        {
-          "campaign": "Service - Attack - Brand | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 61,
-          "users": 29,
-          "bounceRate": 39.3,
-          "avgSessionDuration": 160.0
-        },
-        {
-          "campaign": "(not set)",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 45,
-          "users": 44,
-          "bounceRate": 93.3,
-          "avgSessionDuration": 42.3
-        },
-        {
-          "campaign": "Attack - Locations | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 45,
-          "users": 35,
-          "bounceRate": 26.7,
-          "avgSessionDuration": 471.5
-        },
-        {
-          "campaign": "Attack - New Inventory - X5 | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 32,
-          "users": 25,
-          "bounceRate": 21.9,
-          "avgSessionDuration": 155.6
-        },
-        {
-          "campaign": "Service - Defend - Customer List | Paid Search",
-          "source": "google",
-          "medium": "cpc",
-          "channel": "google / cpc",
-          "sessions": 29,
-          "users": 23,
-          "bounceRate": 27.6,
-          "avgSessionDuration": 334.4
+          "sessions": 90,
+          "users": 76,
+          "bounceRate": 68.9,
+          "avgSessionDuration": 92.0
         },
         {
           "campaign": "00-ALL-NA_RTN_Retatgeting_New-X7__AttackNewInventoryRemarketing&PageEngagersMeta - Copy",
           "source": "facebook",
           "medium": "cpc",
           "channel": "facebook / cpc",
-          "sessions": 18,
-          "users": 17,
-          "bounceRate": 50.0,
-          "avgSessionDuration": 220.3
+          "sessions": 57,
+          "users": 51,
+          "bounceRate": 52.6,
+          "avgSessionDuration": 139.3
+        },
+        {
+          "campaign": "Attack - New Inventory - X3 | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 56,
+          "users": 45,
+          "bounceRate": 33.9,
+          "avgSessionDuration": 245.4
+        },
+        {
+          "campaign": "Attack - Locations | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 48,
+          "users": 38,
+          "bounceRate": 25.0,
+          "avgSessionDuration": 473.1
+        },
+        {
+          "campaign": "(not set)",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 47,
+          "users": 46,
+          "bounceRate": 93.6,
+          "avgSessionDuration": 5.6
+        },
+        {
+          "campaign": "Service - Attack - Brand | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 46,
+          "users": 26,
+          "bounceRate": 32.6,
+          "avgSessionDuration": 208.9
+        },
+        {
+          "campaign": "Attack - New Inventory - X5 | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 34,
+          "users": 26,
+          "bounceRate": 23.5,
+          "avgSessionDuration": 162.2
+        },
+        {
+          "campaign": "Service - Defend - Customer List | Paid Search",
+          "source": "google",
+          "medium": "cpc",
+          "channel": "google / cpc",
+          "sessions": 33,
+          "users": 25,
+          "bounceRate": 36.4,
+          "avgSessionDuration": 283.8
         }
       ],
       "hostnames": {
-        "total": 66625,
+        "total": 65888,
         "rows": [
           {
             "hostname": "bmwofjackson.net",
-            "sessions": 66493,
-            "users": 44980,
+            "sessions": 65754,
+            "users": 44535,
             "share": 99.8
           },
           {
             "hostname": "www.bmwofjackson.net",
-            "sessions": 80,
-            "users": 80,
+            "sessions": 81,
+            "users": 81,
             "share": 0.1
           },
           {
             "hostname": "(not set)",
-            "sessions": 51,
-            "users": 797,
+            "sessions": 52,
+            "users": 829,
             "share": 0.1
           },
           {
@@ -2481,7 +2471,7 @@
           {
             "hostname": "",
             "sessions": 0,
-            "users": 22,
+            "users": 5,
             "share": 0.0
           }
         ]
@@ -2489,178 +2479,177 @@
       "top_pages": [
         {
           "pagePath": "/",
-          "sessions": 16828,
-          "avgSessionDuration": 57.3,
-          "bounceRate": 40.4,
-          "pageviews": 20626
+          "sessions": 16309,
+          "avgSessionDuration": 58.6,
+          "bounceRate": 38.9,
+          "pageviews": 20205
         },
         {
           "pagePath": "/inventory",
-          "sessions": 12434,
-          "avgSessionDuration": 161.6,
-          "bounceRate": 16.6,
-          "pageviews": 36729
+          "sessions": 12283,
+          "avgSessionDuration": 163.9,
+          "bounceRate": 16.4,
+          "pageviews": 36443
         },
         {
           "pagePath": "/cars/new-x5",
-          "sessions": 5986,
-          "avgSessionDuration": 86.8,
-          "bounceRate": 66.4,
-          "pageviews": 7688
+          "sessions": 6184,
+          "avgSessionDuration": 85.5,
+          "bounceRate": 66.8,
+          "pageviews": 7877
         },
         {
           "pagePath": "/cars/new-x3",
-          "sessions": 5715,
-          "avgSessionDuration": 70.5,
-          "bounceRate": 72.6,
-          "pageviews": 7117
+          "sessions": 5850,
+          "avgSessionDuration": 71.0,
+          "bounceRate": 72.4,
+          "pageviews": 7240
         },
         {
           "pagePath": "/oil-change",
-          "sessions": 2636,
-          "avgSessionDuration": 90.6,
-          "bounceRate": 66.0,
-          "pageviews": 2988
+          "sessions": 2748,
+          "avgSessionDuration": 92.8,
+          "bounceRate": 65.6,
+          "pageviews": 3103
         },
         {
           "pagePath": "/service",
-          "sessions": 2236,
-          "avgSessionDuration": 166.2,
-          "bounceRate": 39.0,
-          "pageviews": 2843
+          "sessions": 2241,
+          "avgSessionDuration": 167.6,
+          "bounceRate": 39.2,
+          "pageviews": 2842
         },
         {
           "pagePath": "/inventory/New-2026-BMW-X5-M60i-5UX33EU02T9531548",
-          "sessions": 1479,
-          "avgSessionDuration": 87.0,
-          "bounceRate": 39.4,
-          "pageviews": 1547
+          "sessions": 1477,
+          "avgSessionDuration": 86.3,
+          "bounceRate": 39.1,
+          "pageviews": 1546
         },
         {
           "pagePath": "/cars/bmw-certified",
-          "sessions": 1126,
-          "avgSessionDuration": 154.5,
+          "sessions": 1107,
+          "avgSessionDuration": 155.6,
           "bounceRate": 9.4,
-          "pageviews": 2662
-        },
-        {
-          "pagePath": "/cars/new-5-series",
-          "sessions": 1052,
-          "avgSessionDuration": 57.3,
-          "bounceRate": 68.8,
-          "pageviews": 1288
-        },
-        {
-          "pagePath": "/cars/new-3-series",
-          "sessions": 973,
-          "avgSessionDuration": 63.6,
-          "bounceRate": 70.4,
-          "pageviews": 1177
-        },
-        {
-          "pagePath": "/inventory/New-2027-BMW-X5-40-5UX63JF09V9648548",
-          "sessions": 969,
-          "avgSessionDuration": 61.8,
-          "bounceRate": 61.6,
-          "pageviews": 1041
+          "pageviews": 2638
         },
         {
           "pagePath": "/cars/new-x7",
-          "sessions": 948,
-          "avgSessionDuration": 123.7,
-          "bounceRate": 44.1,
-          "pageviews": 1412
+          "sessions": 1056,
+          "avgSessionDuration": 122.8,
+          "bounceRate": 45.3,
+          "pageviews": 1545
+        },
+        {
+          "pagePath": "/cars/new-5-series",
+          "sessions": 1054,
+          "avgSessionDuration": 56.6,
+          "bounceRate": 69.2,
+          "pageviews": 1289
+        },
+        {
+          "pagePath": "/inventory/New-2027-BMW-X5-40-5UX63JF09V9648548",
+          "sessions": 999,
+          "avgSessionDuration": 62.0,
+          "bounceRate": 61.4,
+          "pageviews": 1074
+        },
+        {
+          "pagePath": "/cars/new-3-series",
+          "sessions": 984,
+          "avgSessionDuration": 63.4,
+          "bounceRate": 70.2,
+          "pageviews": 1194
         }
       ],
       "top_pages_30": [
         {
           "pagePath": "/inventory",
-          "sessions": 3895,
-          "avgSessionDuration": 159.9,
-          "bounceRate": 17.5,
-          "pageviews": 11179
+          "sessions": 3794,
+          "avgSessionDuration": 159.7,
+          "bounceRate": 17.6,
+          "pageviews": 10835
         },
         {
           "pagePath": "/",
-          "sessions": 3866,
-          "avgSessionDuration": 63.8,
-          "bounceRate": 25.4,
-          "pageviews": 4957
+          "sessions": 3770,
+          "avgSessionDuration": 64.5,
+          "bounceRate": 25.8,
+          "pageviews": 4853
         },
         {
           "pagePath": "/cars/new-x5",
-          "sessions": 1616,
-          "avgSessionDuration": 109.4,
-          "bounceRate": 64.9,
-          "pageviews": 2015
+          "sessions": 1774,
+          "avgSessionDuration": 104.7,
+          "bounceRate": 65.6,
+          "pageviews": 2186
         },
         {
           "pagePath": "/oil-change",
-          "sessions": 1287,
-          "avgSessionDuration": 104.7,
-          "bounceRate": 64.2,
-          "pageviews": 1431
+          "sessions": 1341,
+          "avgSessionDuration": 102.0,
+          "bounceRate": 64.4,
+          "pageviews": 1475
         },
         {
           "pagePath": "/cars/new-x3",
-          "sessions": 1142,
-          "avgSessionDuration": 83.1,
-          "bounceRate": 65.5,
-          "pageviews": 1434
+          "sessions": 1298,
+          "avgSessionDuration": 83.8,
+          "bounceRate": 64.9,
+          "pageviews": 1625
         },
         {
           "pagePath": "/inventory/New-2027-BMW-X5-40-5UX63JF09V9648548",
-          "sessions": 904,
-          "avgSessionDuration": 63.8,
-          "bounceRate": 61.6,
-          "pageviews": 975
-        },
-        {
-          "pagePath": "/service",
-          "sessions": 740,
-          "avgSessionDuration": 155.8,
-          "bounceRate": 38.1,
-          "pageviews": 914
-        },
-        {
-          "pagePath": "/inventory/New-2026-BMW-X5-M60i-5UX33EU02T9531548",
-          "sessions": 613,
-          "avgSessionDuration": 79.4,
-          "bounceRate": 47.0,
-          "pageviews": 658
+          "sessions": 886,
+          "avgSessionDuration": 64.4,
+          "bounceRate": 61.4,
+          "pageviews": 956
         },
         {
           "pagePath": "/cars/new-x7",
-          "sessions": 602,
-          "avgSessionDuration": 125.5,
-          "bounceRate": 53.0,
-          "pageviews": 773
+          "sessions": 721,
+          "avgSessionDuration": 119.5,
+          "bounceRate": 54.0,
+          "pageviews": 911
         },
         {
-          "pagePath": "/service-offers",
-          "sessions": 334,
-          "avgSessionDuration": 94.8,
-          "bounceRate": 39.5,
-          "pageviews": 401
+          "pagePath": "/service",
+          "sessions": 712,
+          "avgSessionDuration": 159.4,
+          "bounceRate": 38.1,
+          "pageviews": 881
+        },
+        {
+          "pagePath": "/inventory/New-2026-BMW-X5-M60i-5UX33EU02T9531548",
+          "sessions": 531,
+          "avgSessionDuration": 80.2,
+          "bounceRate": 49.3,
+          "pageviews": 572
         },
         {
           "pagePath": "/inventory/New-2026-BMW-X3-30_xDrive-5UX53GP04T9658785",
-          "sessions": 332,
-          "avgSessionDuration": 114.9,
-          "bounceRate": 63.3,
-          "pageviews": 357
+          "sessions": 366,
+          "avgSessionDuration": 114.5,
+          "bounceRate": 63.9,
+          "pageviews": 399
         },
         {
-          "pagePath": "/new-bmw-specials",
-          "sessions": 272,
-          "avgSessionDuration": 92.7,
-          "bounceRate": 14.7,
-          "pageviews": 357
+          "pagePath": "/inventory/Used-2022-Honda-Pilot-EX-L-5FNYF5H50NB002094",
+          "sessions": 328,
+          "avgSessionDuration": 102.1,
+          "bounceRate": 61.0,
+          "pageviews": 337
+        },
+        {
+          "pagePath": "/service-offers",
+          "sessions": 325,
+          "avgSessionDuration": 83.7,
+          "bounceRate": 40.3,
+          "pageviews": 389
         }
       ],
       "weekly_current": {
         "labels": [
-          "202549",
           "202550",
           "202551",
           "202552",
@@ -2713,10 +2702,10 @@
           "202646",
           "202647",
           "202648",
-          "202649"
+          "202649",
+          "202650"
         ],
         "sessions": [
-          1641,
           3569,
           3385,
           3576,
@@ -2769,7 +2758,8 @@
           4025,
           5209,
           4900,
-          2959
+          4407,
+          686
         ]
       },
       "weekly_prior": {
@@ -2830,7 +2820,7 @@
           "202549"
         ],
         "sessions": [
-          1859,
+          422,
           3856,
           3834,
           4646,
@@ -2883,22 +2873,22 @@
           4263,
           4911,
           4187,
-          1780
+          3413
         ]
       }
     }
   },
   "harris_porsche": {
     "q1_2026": {
-      "sessions": 7791,
-      "users": 6719,
-      "newUsers": 3824,
-      "pageviews": 35940,
+      "sessions": 7830,
+      "users": 6734,
+      "newUsers": 3815,
+      "pageviews": 35745,
       "pagesPerSession": 4.61,
-      "bounceRate": 26.6,
-      "avgSessionDuration": 204.5,
-      "engagementRate": 73.4,
-      "mobilePct": 69.3
+      "bounceRate": 27.1,
+      "avgSessionDuration": 206.5,
+      "engagementRate": 72.9,
+      "mobilePct": 69.2
     },
     "q1_prev": {
       "sessions": 0,
@@ -2912,192 +2902,192 @@
       "mobilePct": 0.0
     },
     "last30": {
-      "sessions": 2160,
-      "users": 1887,
-      "newUsers": 1086,
-      "pageviews": 10132,
-      "pagesPerSession": 4.7,
-      "bounceRate": 24.8,
-      "avgSessionDuration": 215.0,
-      "engagementRate": 75.2,
-      "mobilePct": 67.1
+      "sessions": 2209,
+      "users": 1904,
+      "newUsers": 1118,
+      "pageviews": 10389,
+      "pagesPerSession": 4.71,
+      "bounceRate": 25.3,
+      "avgSessionDuration": 218.6,
+      "engagementRate": 74.7,
+      "mobilePct": 69.1
     },
     "last60": {
-      "sessions": 5139,
-      "users": 4439,
-      "newUsers": 2501,
-      "pageviews": 23067,
-      "pagesPerSession": 4.48,
-      "bounceRate": 26.7,
-      "avgSessionDuration": 205.7,
-      "engagementRate": 73.3,
-      "mobilePct": 68.5
+      "sessions": 5135,
+      "users": 4416,
+      "newUsers": 2507,
+      "pageviews": 23160,
+      "pagesPerSession": 4.53,
+      "bounceRate": 26.4,
+      "avgSessionDuration": 209.1,
+      "engagementRate": 73.6,
+      "mobilePct": 69.0
     },
     "last90": {
-      "sessions": 7791,
-      "users": 6719,
-      "newUsers": 3824,
-      "pageviews": 35940,
+      "sessions": 7830,
+      "users": 6734,
+      "newUsers": 3815,
+      "pageviews": 35745,
       "pagesPerSession": 4.61,
-      "bounceRate": 26.6,
-      "avgSessionDuration": 204.5,
-      "engagementRate": 73.4,
-      "mobilePct": 69.3
+      "bounceRate": 27.1,
+      "avgSessionDuration": 206.5,
+      "engagementRate": 72.9,
+      "mobilePct": 69.2
     },
     "mtd": {
-      "sessions": 251,
-      "users": 208,
-      "newUsers": 121,
-      "pageviews": 1575,
-      "pagesPerSession": 6.27,
-      "bounceRate": 22.3,
-      "avgSessionDuration": 210.9,
-      "engagementRate": 77.7,
-      "mobilePct": 60.6
+      "sessions": 530,
+      "users": 425,
+      "newUsers": 250,
+      "pageviews": 2995,
+      "pagesPerSession": 5.64,
+      "bounceRate": 25.8,
+      "avgSessionDuration": 238.0,
+      "engagementRate": 74.2,
+      "mobilePct": 68.4
     },
     "prev30": {
-      "sessions": 2979,
-      "users": 2552,
-      "newUsers": 1415,
-      "pageviews": 12935,
-      "pagesPerSession": 4.33,
-      "bounceRate": 27.8,
-      "avgSessionDuration": 199.0,
-      "engagementRate": 72.2,
-      "mobilePct": 68.9
+      "sessions": 2926,
+      "users": 2512,
+      "newUsers": 1389,
+      "pageviews": 12771,
+      "pagesPerSession": 4.37,
+      "bounceRate": 27.4,
+      "avgSessionDuration": 201.0,
+      "engagementRate": 72.6,
+      "mobilePct": 68.5
     },
     "prev60": {
-      "sessions": 2731,
-      "users": 2352,
-      "newUsers": 1381,
-      "pageviews": 13234,
+      "sessions": 3013,
+      "users": 2591,
+      "newUsers": 1504,
+      "pageviews": 14558,
       "pagesPerSession": 4.85,
-      "bounceRate": 25.2,
-      "avgSessionDuration": 203.7,
-      "engagementRate": 74.8,
-      "mobilePct": 70.5
+      "bounceRate": 24.9,
+      "avgSessionDuration": 206.5,
+      "engagementRate": 75.1,
+      "mobilePct": 69.9
     },
     "prev90": {
-      "sessions": 79,
-      "users": 72,
-      "newUsers": 58,
-      "pageviews": 361,
-      "pagesPerSession": 4.57,
-      "bounceRate": 24.1,
-      "avgSessionDuration": 258.7,
-      "engagementRate": 75.9,
-      "mobilePct": 65.8
+      "sessions": 318,
+      "users": 273,
+      "newUsers": 196,
+      "pageviews": 1973,
+      "pagesPerSession": 6.2,
+      "bounceRate": 23.3,
+      "avgSessionDuration": 271.9,
+      "engagementRate": 76.7,
+      "mobilePct": 69.8
     },
     "prev_mtd": {
-      "sessions": 264,
-      "users": 218,
-      "newUsers": 119,
-      "pageviews": 1117,
-      "pagesPerSession": 4.23,
-      "bounceRate": 29.9,
-      "avgSessionDuration": 200.5,
-      "engagementRate": 70.1,
-      "mobilePct": 65.5
+      "sessions": 500,
+      "users": 422,
+      "newUsers": 212,
+      "pageviews": 2173,
+      "pagesPerSession": 4.34,
+      "bounceRate": 27.5,
+      "avgSessionDuration": 205.8,
+      "engagementRate": 72.5,
+      "mobilePct": 63.8
     },
     "windows": {
       "last30": {
-        "start": "2026-11-04",
-        "end": "2026-12-03"
+        "start": "2026-11-07",
+        "end": "2026-12-06"
       },
       "last60": {
-        "start": "2026-10-05",
-        "end": "2026-12-03"
+        "start": "2026-10-08",
+        "end": "2026-12-06"
       },
       "last90": {
-        "start": "2026-09-05",
-        "end": "2026-12-03"
+        "start": "2026-09-08",
+        "end": "2026-12-06"
       },
       "mtd": {
         "start": "2026-12-01",
-        "end": "2026-12-04"
+        "end": "2026-12-07"
       },
       "prev_mtd": {
         "start": "2026-11-01",
-        "end": "2026-11-04"
+        "end": "2026-11-07"
       }
     },
     "sources": [
       {
         "source": "google",
         "medium": "organic",
-        "sessions": 2706,
-        "users": 1861
+        "sessions": 2760,
+        "users": 1885
       },
       {
         "source": "google",
         "medium": "cpc",
         "sessions": 1860,
-        "users": 1496
+        "users": 1480
       },
       {
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 1403,
-        "users": 795
+        "sessions": 1385,
+        "users": 787
       },
       {
         "source": "l.facebook.com",
         "medium": "referral",
-        "sessions": 310,
-        "users": 184
+        "sessions": 318,
+        "users": 190
       },
       {
         "source": "facebook.com",
         "medium": "referral",
-        "sessions": 212,
-        "users": 181
+        "sessions": 213,
+        "users": 183
       },
       {
         "source": "bing",
         "medium": "organic",
-        "sessions": 209,
-        "users": 129
+        "sessions": 210,
+        "users": 131
       },
       {
         "source": "lm.facebook.com",
         "medium": "referral",
-        "sessions": 183,
-        "users": 124
+        "sessions": 184,
+        "users": 120
       },
       {
         "source": "(not set)",
         "medium": "(not set)",
-        "sessions": 170,
-        "users": 166
+        "sessions": 173,
+        "users": 167
       },
       {
         "source": "instagram.com",
         "medium": "referral",
-        "sessions": 153,
-        "users": 97
+        "sessions": 152,
+        "users": 95
       },
       {
         "source": "m.facebook.com",
         "medium": "referral",
-        "sessions": 153,
-        "users": 77
+        "sessions": 151,
+        "users": 74
       },
       {
         "source": "autotrader.com",
         "medium": "referral",
-        "sessions": 97,
-        "users": 43
+        "sessions": 95,
+        "users": 42
       },
       {
         "source": "yahoo",
         "medium": "organic",
-        "sessions": 80,
-        "users": 48
+        "sessions": 84,
+        "users": 50
       },
       {
         "source": "chatgpt.com",
         "medium": "ai-assistant",
-        "sessions": 43,
+        "sessions": 42,
         "users": 37
       },
       {
@@ -3115,14 +3105,14 @@
       {
         "source": "vinurl.com",
         "medium": "referral",
-        "sessions": 30,
-        "users": 20
+        "sessions": 26,
+        "users": 16
       },
       {
         "source": "(data not available)",
         "medium": "(data not available)",
-        "sessions": 17,
-        "users": 17
+        "sessions": 19,
+        "users": 19
       },
       {
         "source": "ig",
@@ -3143,79 +3133,79 @@
         "users": 10
       }
     ],
-    "mobile_pct": 67.1,
+    "mobile_pct": 69.1,
     "high_bounce": [
       {
         "pagePath": "/en/service",
         "sessions": 33,
-        "bounceRate": 42.4,
-        "avgSessionDuration": 79.2
-      },
-      {
-        "pagePath": "/en/contact",
-        "sessions": 26,
-        "bounceRate": 38.5,
-        "avgSessionDuration": 29.8
+        "bounceRate": 48.5,
+        "avgSessionDuration": 79.7
       },
       {
         "pagePath": "/en/specials/service-parts",
-        "sessions": 23,
-        "bounceRate": 30.4,
-        "avgSessionDuration": 132.6
+        "sessions": 24,
+        "bounceRate": 37.5,
+        "avgSessionDuration": 129.0
       },
       {
-        "pagePath": "/en/inventory/porsche/porsche-macan-t-preowned-QLN0QO",
-        "sessions": 26,
-        "bounceRate": 23.1,
-        "avgSessionDuration": 102.5
-      },
-      {
-        "pagePath": "/en/specials/new",
-        "sessions": 71,
-        "bounceRate": 21.1,
-        "avgSessionDuration": 44.7
+        "pagePath": "/en/contact",
+        "sessions": 27,
+        "bounceRate": 37.0,
+        "avgSessionDuration": 30.6
       },
       {
         "pagePath": "/us/en_US",
-        "sessions": 24,
-        "bounceRate": 20.8,
-        "avgSessionDuration": 27.5
+        "sessions": 23,
+        "bounceRate": 26.1,
+        "avgSessionDuration": 28.6
+      },
+      {
+        "pagePath": "/en/specials/new",
+        "sessions": 70,
+        "bounceRate": 24.3,
+        "avgSessionDuration": 43.7
+      },
+      {
+        "pagePath": "/en/inventory/porsche/porsche-macan-t-preowned-QLN0QO",
+        "sessions": 28,
+        "bounceRate": 21.4,
+        "avgSessionDuration": 94.8
       },
       {
         "pagePath": "/en/inventory/porsche/porsche-panamera-4-ehybrid-preowned-3KN2M8",
-        "sessions": 46,
+        "sessions": 51,
         "bounceRate": 19.6,
-        "avgSessionDuration": 145.5
+        "avgSessionDuration": 131.6
       },
       {
         "pagePath": "/en/about-us/staff",
-        "sessions": 88,
-        "bounceRate": 18.2,
-        "avgSessionDuration": 176.8
-      },
-      {
-        "pagePath": "/en/inventory/porsche/porsche-cayenne-gts-preowned-4G27EZ",
-        "sessions": 39,
-        "bounceRate": 15.4,
-        "avgSessionDuration": 48.0
-      },
-      {
-        "pagePath": "/en/inventory/porsche/porsche-macan-s-new-44EMM9",
-        "sessions": 26,
-        "bounceRate": 15.4,
-        "avgSessionDuration": 43.3
+        "sessions": 79,
+        "bounceRate": 19.0,
+        "avgSessionDuration": 201.4
       },
       {
         "pagePath": "/en",
-        "sessions": 1108,
+        "sessions": 1117,
         "bounceRate": 15.0,
-        "avgSessionDuration": 40.0
+        "avgSessionDuration": 35.7
       },
       {
-        "pagePath": "/en/inventory/porsche/porsche-macan-sport-edition-preowned-956XMP",
+        "pagePath": "/en/inventory/porsche/porsche-cayenne-gts-preowned-4G27EZ",
+        "sessions": 40,
+        "bounceRate": 15.0,
+        "avgSessionDuration": 47.0
+      },
+      {
+        "pagePath": "/en/inventory/porsche/porsche-cayenne-preowned-K70X0N",
         "sessions": 21,
         "bounceRate": 14.3,
-        "avgSessionDuration": 161.2
+        "avgSessionDuration": 34.8
+      },
+      {
+        "pagePath": "/en/inventory/porsche/porsche-panamera-new-EXM7X0",
+        "sessions": 21,
+        "bounceRate": 14.3,
+        "avgSessionDuration": 54.6
       }
     ],
     "panels": {
@@ -3225,10 +3215,10 @@
           "source": "google",
           "medium": "cpc",
           "channel": "google / cpc",
-          "sessions": 360,
-          "users": 296,
-          "bounceRate": 19.2,
-          "avgSessionDuration": 215.2
+          "sessions": 389,
+          "users": 301,
+          "bounceRate": 22.1,
+          "avgSessionDuration": 198.3
         },
         {
           "campaign": "(not set)",
@@ -3238,7 +3228,7 @@
           "sessions": 67,
           "users": 54,
           "bounceRate": 31.3,
-          "avgSessionDuration": 151.7
+          "avgSessionDuration": 152.1
         },
         {
           "campaign": "(referral)",
@@ -3252,24 +3242,24 @@
         }
       ],
       "hostnames": {
-        "total": 7979,
+        "total": 7938,
         "rows": [
           {
             "hostname": "harris.porsche.com",
-            "sessions": 7721,
-            "users": 5037,
+            "sessions": 7683,
+            "users": 5031,
             "share": 96.8
           },
           {
             "hostname": "deal.porsche.com",
-            "sessions": 152,
-            "users": 92,
+            "sessions": 148,
+            "users": 91,
             "share": 1.9
           },
           {
             "hostname": "service-booking.aftersales.porsche.com",
-            "sessions": 103,
-            "users": 70,
+            "sessions": 104,
+            "users": 71,
             "share": 1.3
           },
           {
@@ -3283,173 +3273,173 @@
       "top_pages": [
         {
           "pagePath": "/en/inventory/porsche/search",
-          "sessions": 4577,
-          "avgSessionDuration": 132.0,
-          "bounceRate": 11.4,
-          "pageviews": 12846
+          "sessions": 4576,
+          "avgSessionDuration": 130.0,
+          "bounceRate": 12.0,
+          "pageviews": 12832
         },
         {
           "pagePath": "/en",
-          "sessions": 3896,
-          "avgSessionDuration": 39.4,
-          "bounceRate": 18.5,
+          "sessions": 3900,
+          "avgSessionDuration": 39.0,
+          "bounceRate": 18.2,
           "pageviews": 463
         },
         {
           "pagePath": "/en/specials/new",
-          "sessions": 353,
-          "avgSessionDuration": 32.7,
-          "bounceRate": 22.4,
-          "pageviews": 107
+          "sessions": 352,
+          "avgSessionDuration": 32.3,
+          "bounceRate": 23.0,
+          "pageviews": 104
         },
         {
           "pagePath": "/en/inventory/other-brands/search",
-          "sessions": 291,
-          "avgSessionDuration": 54.5,
-          "bounceRate": 6.9,
-          "pageviews": 261
+          "sessions": 292,
+          "avgSessionDuration": 52.8,
+          "bounceRate": 7.5,
+          "pageviews": 252
         },
         {
           "pagePath": "/en/about-us/staff",
-          "sessions": 244,
-          "avgSessionDuration": 169.7,
-          "bounceRate": 19.3,
-          "pageviews": 115
+          "sessions": 245,
+          "avgSessionDuration": 173.6,
+          "bounceRate": 19.2,
+          "pageviews": 114
         },
         {
           "pagePath": "/en/inventory/porsche/porsche-911-carrera-new-25GXRK",
-          "sessions": 193,
-          "avgSessionDuration": 59.8,
-          "bounceRate": 7.3,
-          "pageviews": 269
+          "sessions": 182,
+          "avgSessionDuration": 59.2,
+          "bounceRate": 6.0,
+          "pageviews": 253
         },
         {
           "pagePath": "/en/inventory/porsche/porsche-cayenne-ehybrid-new-WX9R6L",
-          "sessions": 160,
-          "avgSessionDuration": 34.6,
-          "bounceRate": 7.5,
-          "pageviews": 206
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-cayenne-turbo-gt-new-QOZ5K2",
-          "sessions": 157,
-          "avgSessionDuration": 61.8,
-          "bounceRate": 8.3,
-          "pageviews": 211
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-911-carrera-new-25GXRK/media",
-          "sessions": 151,
-          "avgSessionDuration": 72.1,
-          "bounceRate": 4.0,
-          "pageviews": 603
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-911-carrera-4-gts-preowned-L603L9",
-          "sessions": 142,
-          "avgSessionDuration": 83.1,
-          "bounceRate": 4.9,
-          "pageviews": 201
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-911-carrera-preowned-L6EG6Q",
-          "sessions": 131,
-          "avgSessionDuration": 92.0,
-          "bounceRate": 4.6,
+          "sessions": 154,
+          "avgSessionDuration": 35.4,
+          "bounceRate": 7.8,
           "pageviews": 199
         },
         {
-          "pagePath": "/en/inventory/porsche/porsche-cayenne-turbo-gt-new-QOZ5K2/media",
+          "pagePath": "/en/inventory/porsche/porsche-cayenne-turbo-gt-new-QOZ5K2",
+          "sessions": 151,
+          "avgSessionDuration": 62.7,
+          "bounceRate": 7.9,
+          "pageviews": 206
+        },
+        {
+          "pagePath": "/en/inventory/porsche/porsche-911-carrera-4-gts-preowned-L603L9",
+          "sessions": 140,
+          "avgSessionDuration": 83.9,
+          "bounceRate": 5.0,
+          "pageviews": 199
+        },
+        {
+          "pagePath": "/en/inventory/porsche/porsche-911-carrera-new-25GXRK/media",
+          "sessions": 140,
+          "avgSessionDuration": 75.2,
+          "bounceRate": 2.9,
+          "pageviews": 552
+        },
+        {
+          "pagePath": "/en/inventory/porsche/porsche-911-carrera-preowned-L6EG6Q",
+          "sessions": 123,
+          "avgSessionDuration": 95.2,
+          "bounceRate": 4.9,
+          "pageviews": 187
+        },
+        {
+          "pagePath": "/en/models/911",
           "sessions": 117,
-          "avgSessionDuration": 78.1,
-          "bounceRate": 4.3,
-          "pageviews": 608
+          "avgSessionDuration": 49.3,
+          "bounceRate": 2.6,
+          "pageviews": 57
         }
       ],
       "top_pages_30": [
         {
           "pagePath": "/en/inventory/porsche/search",
-          "sessions": 1336,
-          "avgSessionDuration": 157.1,
-          "bounceRate": 10.9,
-          "pageviews": 3798
+          "sessions": 1374,
+          "avgSessionDuration": 148.0,
+          "bounceRate": 11.7,
+          "pageviews": 3870
         },
         {
           "pagePath": "/en",
-          "sessions": 1108,
-          "avgSessionDuration": 40.0,
+          "sessions": 1117,
+          "avgSessionDuration": 35.7,
           "bounceRate": 15.0,
-          "pageviews": 143
+          "pageviews": 153
         },
         {
           "pagePath": "/en/about-us/staff",
-          "sessions": 88,
-          "avgSessionDuration": 176.8,
-          "bounceRate": 18.2,
-          "pageviews": 37
+          "sessions": 79,
+          "avgSessionDuration": 201.4,
+          "bounceRate": 19.0,
+          "pageviews": 32
         },
         {
           "pagePath": "/en/specials/new",
-          "sessions": 71,
-          "avgSessionDuration": 44.7,
-          "bounceRate": 21.1,
-          "pageviews": 22
+          "sessions": 70,
+          "avgSessionDuration": 43.7,
+          "bounceRate": 24.3,
+          "pageviews": 20
         },
         {
           "pagePath": "/en/inventory/porsche/porsche-cayenne-turbo-gt-new-QOZ5K2",
-          "sessions": 59,
-          "avgSessionDuration": 69.0,
-          "bounceRate": 8.5,
-          "pageviews": 71
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-911-carrera-4-gts-preowned-L603L9",
-          "sessions": 57,
-          "avgSessionDuration": 35.3,
-          "bounceRate": 3.5,
-          "pageviews": 81
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-911-gt3-preowned-D4NWZE",
-          "sessions": 57,
-          "avgSessionDuration": 95.4,
-          "bounceRate": 3.5,
-          "pageviews": 80
+          "sessions": 61,
+          "avgSessionDuration": 67.3,
+          "bounceRate": 8.2,
+          "pageviews": 74
         },
         {
           "pagePath": "/en/inventory/other-brands/search",
-          "sessions": 54,
-          "avgSessionDuration": 55.4,
-          "bounceRate": 7.4,
-          "pageviews": 49
+          "sessions": 60,
+          "avgSessionDuration": 48.6,
+          "bounceRate": 11.7,
+          "pageviews": 48
+        },
+        {
+          "pagePath": "/en/inventory/porsche/porsche-911-carrera-4-gts-preowned-L603L9",
+          "sessions": 55,
+          "avgSessionDuration": 36.0,
+          "bounceRate": 3.6,
+          "pageviews": 76
         },
         {
           "pagePath": "/en/inventory/porsche/porsche-panamera-4-ehybrid-preowned-3KN2M8",
-          "sessions": 46,
-          "avgSessionDuration": 145.5,
+          "sessions": 51,
+          "avgSessionDuration": 131.6,
           "bounceRate": 19.6,
-          "pageviews": 50
-        },
-        {
-          "pagePath": "/en/inventory/porsche/porsche-911-gt3-preowned-D4NWZE/media",
-          "sessions": 44,
-          "avgSessionDuration": 60.2,
-          "bounceRate": 0.0,
-          "pageviews": 200
+          "pageviews": 56
         },
         {
           "pagePath": "/en/inventory/porsche/porsche-cayenne-turbo-gt-new-QOZ5K2/media",
-          "sessions": 44,
-          "avgSessionDuration": 77.6,
-          "bounceRate": 4.5,
-          "pageviews": 356
+          "sessions": 46,
+          "avgSessionDuration": 75.6,
+          "bounceRate": 4.3,
+          "pageviews": 390
         },
         {
           "pagePath": "/en/models/cayenne",
           "sessions": 42,
-          "avgSessionDuration": 29.2,
-          "bounceRate": 11.9,
-          "pageviews": 15
+          "avgSessionDuration": 28.7,
+          "bounceRate": 9.5,
+          "pageviews": 14
+        },
+        {
+          "pagePath": "/en/inventory/porsche/porsche-911-gt3-preowned-D4NWZE",
+          "sessions": 40,
+          "avgSessionDuration": 112.7,
+          "bounceRate": 5.0,
+          "pageviews": 56
+        },
+        {
+          "pagePath": "/en/inventory/porsche/porsche-cayenne-gts-new-6G3RE5",
+          "sessions": 40,
+          "avgSessionDuration": 98.5,
+          "bounceRate": 12.5,
+          "pageviews": 65
         }
       ],
       "weekly_current": {
@@ -3467,7 +3457,8 @@
           "202646",
           "202647",
           "202648",
-          "202649"
+          "202649",
+          "202650"
         ],
         "sessions": [
           166,
@@ -3483,7 +3474,8 @@
           529,
           549,
           436,
-          351
+          554,
+          77
         ]
       },
       "weekly_prior": {
